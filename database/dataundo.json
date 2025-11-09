@@ -1,0 +1,3370 @@
+[
+    {
+        "msgId": "6338467730772",
+        "uidFrom": "0",
+        "cliMsgId": "1740115953753",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".und9",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338467752735",
+        "uidFrom": "0",
+        "cliMsgId": "1740115954261",
+        "msgType": "webchat",
+        "content": {},
+        "text": "⋄ Sai Lệnh! Vui Lòng Chat: .menu hoặc .menu [số trang]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338468110130",
+        "uidFrom": "0",
+        "cliMsgId": "1740115962259",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".undo",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338468093434",
+        "uidFrom": "0",
+        "cliMsgId": "1740115962599",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338468110130,
+                    "cMsgID": 1740115962259,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": null,
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338471569859",
+        "uidFrom": "0",
+        "cliMsgId": "1740116039225",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".detail",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338471588086",
+        "uidFrom": "0",
+        "cliMsgId": "1740116039956",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338471569859,
+                    "cMsgID": 1740116039225,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338471569859, 'cMsgID': 1740116039225, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338471698323",
+        "uidFrom": "0",
+        "cliMsgId": "1740116041976",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f48-zpg-r.zdn.vn/1177945773984087716/75ca58d97c0fc2519b1e.jpg",
+            "thumb": "https://t-f48-zpg-r.zdn.vn/480/1177945773984087716/75ca58d97c0fc2519b1e.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f48-zpg-r.zdn.vn\\/1177945773984087716\\/75ca58d97c0fc2519b1e.jpg\",\"hdSize\":344622,\"height\":2100}"
+        },
+        "text": "Message(title='', description='', href='https://f48-zpg-r.zdn.vn/1177945773984087716/75ca58d97c0fc2519b1e.jpg', thumb='https://t-f48-zpg-r.zdn.vn/480/1177945773984087716/75ca58d97c0fc2519b1e.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f48-zpg-r.zdn.vn\\\\/1177945773984087716\\\\/75ca58d97c0fc2519b1e.jpg\",\"hdSize\":344622,\"height\":2100}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338471826420",
+        "uidFrom": "0",
+        "cliMsgId": "1740116045150",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".undo",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338471815091",
+        "uidFrom": "0",
+        "cliMsgId": "1740116045654",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338471826420,
+                    "cMsgID": 1740116045150,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338471826420, 'cMsgID': 1740116045150, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338471871565",
+        "uidFrom": "0",
+        "cliMsgId": "1740116046797",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey vừa thu hồi:",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338471871585",
+        "uidFrom": "0",
+        "cliMsgId": "1740116046912",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f50-zpg-r.zdn.vn/3567202629730421948/662ff4e6d1306f6e3621.jpg",
+            "thumb": "https://t-f50-zpg-r.zdn.vn/480/3567202629730421948/662ff4e6d1306f6e3621.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":571,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f50-zpg-r.zdn.vn\\/3567202629730421948\\/662ff4e6d1306f6e3621.jpg\",\"hdSize\":344622,\"height\":600}"
+        },
+        "text": "Message(title='', description='', href='https://f50-zpg-r.zdn.vn/3567202629730421948/662ff4e6d1306f6e3621.jpg', thumb='https://t-f50-zpg-r.zdn.vn/480/3567202629730421948/662ff4e6d1306f6e3621.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":571,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f50-zpg-r.zdn.vn\\\\/3567202629730421948\\\\/662ff4e6d1306f6e3621.jpg\",\"hdSize\":344622,\"height\":600}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338472285772",
+        "uidFrom": "0",
+        "cliMsgId": "1740116054812",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f51-zpg-r.zdn.vn/jpg/5871170177447749584/72d673345effe0a1b9ee.jpg",
+            "thumb": "https://f51-zpg-r.zdn.vn/jpg/5871170177447749584/72d673345effe0a1b9ee.jpg",
+            "params": "{\"width\":128,\"height\":128,\"hd\":\"https:\\/\\/f51-zpg-r.zdn.vn\\/jpg\\/5871170177447749584\\/72d673345effe0a1b9ee.jpg\",\"is_group_layout\":0,\"contentId\":\"1000154471\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='~ Cung Cấp Source Chất Lượng \\n\\n⓵ Source VXK Zalo Bot\\n💳 : 448.000 VNĐ | Có Tiền Thì Làm Phiền Thiên Hạ\\n> Đôi Lời - Project Này Đầy Đủ Chức Năng, Game Giải Trí, Quản Lý Nhóm, Commands (90+) /-ok\\n• Được Support Tận Giường, Sẽ Không Update Nữa Nên Giá Vẫn Giữ\\n\\n🔗 Group Zalo Dev&Test Bot: https://zalo.me/g/dgbqdl384\\n\\n> Ưng Thì Liên Hệ Ngay:\\n\\n• Zalo: 034.586.4723\\n• Facebook: /vuxuankiendzvcl\\n• Telegram: @xkprj or t.me/xkprj\\n\\n🔔 Notification @@\\nXin Phép Giấu Tên Con Chó ( Never Give Up )\\nCó Mấy Cái Api Lỏ Thì Cứ Khoe Lên Khoe Xuống, Mồm Nói Bố Dùng WormGPT Của Dương Công Bằng, Bố Show Api Gemini Ra Thì Khoe Api Check Acc Liên Quân Mobile, Check Thì Đéo Thấy Đâu Mà Acc Check Thì: Tướng 0, Level 0, Skin 0\\nÓc Chó Đến Thế Là Cùng Anh Em Ạ =))', description='', href='https://f51-zpg-r.zdn.vn/jpg/5871170177447749584/72d673345effe0a1b9ee.jpg', thumb='https://f51-zpg-r.zdn.vn/jpg/5871170177447749584/72d673345effe0a1b9ee.jpg', childnumber=0, action='', params='{\"width\":128,\"height\":128,\"hd\":\"https:\\\\/\\\\/f51-zpg-r.zdn.vn\\\\/jpg\\\\/5871170177447749584\\\\/72d673345effe0a1b9ee.jpg\",\"is_group_layout\":0,\"contentId\":\"1000154471\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338472416952",
+        "uidFrom": "0",
+        "cliMsgId": "1740116058507",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey vừa thu hồi:",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338472416968",
+        "uidFrom": "0",
+        "cliMsgId": "1740116058575",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f49-zpg-r.zdn.vn/5977564437388363569/15f41c822754990ac045.jpg",
+            "thumb": "https://t-f49-zpg-r.zdn.vn/480/5977564437388363569/15f41c822754990ac045.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":128,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f49-zpg-r.zdn.vn\\/5977564437388363569\\/15f41c822754990ac045.jpg\",\"hdSize\":344622,\"height\":128}"
+        },
+        "text": "Message(title='~ Cung Cấp Source Chất Lượng \\\\n\\\\n⓵ Source VXK Zalo Bot\\\\n💳 : 448.000 VNĐ | Có Tiền Thì Làm Phiền Thiên Hạ\\\\n> Đôi Lời - Project Này Đầy Đủ Chức Năng, Game Giải Trí, Quản Lý Nhóm, Commands (90+) /-ok\\\\n• Được Support Tận Giường, Sẽ Không Update Nữa Nên Giá Vẫn Giữ\\\\n\\\\n🔗 Group Zalo Dev&Test Bot: https://zalo.me/g/dgbqdl384\\\\n\\\\n> Ưng Thì Liên Hệ Ngay:\\\\n\\\\n• Zalo: 034.586.4723\\\\n• Facebook: /vuxuankiendzvcl\\\\n• Telegram: @xkprj or t.me/xkprj\\\\n\\\\n🔔 Notification @@\\\\nXin Phép Giấu Tên Con Chó ( Never Give Up )\\\\nCó Mấy Cái Api Lỏ Thì Cứ Khoe Lên Khoe Xuống, Mồm Nói Bố Dùng WormGPT Của Dương Công Bằng, Bố Show Api Gemini Ra Thì Khoe Api Check Acc Liên Quân Mobile, Check Thì Đéo Thấy Đâu Mà Acc Check Thì: Tướng 0, Level 0, Skin 0\\\\nÓc Chó Đến Thế Là Cùng Anh Em Ạ =))', description='', href='https://f49-zpg-r.zdn.vn/5977564437388363569/15f41c822754990ac045.jpg', thumb='https://t-f49-zpg-r.zdn.vn/480/5977564437388363569/15f41c822754990ac045.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":128,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f49-zpg-r.zdn.vn\\\\/5977564437388363569\\\\/15f41c822754990ac045.jpg\",\"hdSize\":344622,\"height\":128}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338474179414",
+        "uidFrom": "3329113320809707625",
+        "cliMsgId": "1740116098296",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Bảo 50 card 40 bank",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338474296001",
+        "uidFrom": "0",
+        "cliMsgId": "1740116100910",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338474366318",
+        "uidFrom": "0",
+        "cliMsgId": "1740116102782",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey vừa thu hồi: .",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338474620824",
+        "uidFrom": "0",
+        "cliMsgId": "1740116108306",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Ai mượn bạn nói mà cái địt mẹ bạn lúc lồn nào cũng “aI hỎi?”. Là tôi, tôi đã hỏi. Thật là một cực hình khi phải nặng gánh trách nhiệm của một kẻ tội đồ đã đưa ra câu hỏi và giấu mình vào ngôi thứ ba. Trách nhiệm nặng như quả đất, đặt vào đôi bờ vai nhỏ bé của tôi. Nó như đè nát thân tâm tôi, nó rằng xé con người tôi bởi sức nặng khủng khiếp của Kẻ Đã Hỏi. Thật là một cực hình, quả là địa ngục trần gian, đúng là tra tấn man rợn. Nhưng cuối cùng, tôi cũng được giải phóng khỏi chuỗi ngày đau khổ đó. Đúng, là tôi, tôi đã hỏi, có vấn đề gì không?",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338474694922",
+        "uidFrom": "0",
+        "cliMsgId": "1740116110303",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey vừa thu hồi: Ai mượn bạn nói mà cái địt mẹ bạn lúc lồn nào cũng “aI hỎi?”. Là tôi, tôi đã hỏi. Thật là một cực hình khi phải nặng gánh trách nhiệm của một kẻ tội đồ đã đưa ra câu hỏi và giấu mình vào ngôi thứ ba. Trách nhiệm nặng như quả đất, đặt vào đôi bờ vai nhỏ bé của tôi. Nó như đè nát thân tâm tôi, nó rằng xé con người tôi bởi sức nặng khủng khiếp của Kẻ Đã Hỏi. Thật là một cực hình, quả là địa ngục trần gian, đúng là tra tấn man rợn. Nhưng cuối cùng, tôi cũng được giải phóng khỏi chuỗi ngày đau khổ đó. Đúng, là tôi, tôi đã hỏi, có vấn đề gì không?",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338474903774",
+        "uidFrom": "0",
+        "cliMsgId": "1740116114638",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f58-zpg-r.zdn.vn/jpg/230198693149104260/ed19eb3dd3eb6db534fa.jpg",
+            "thumb": "https://f58-zpg-r.zdn.vn/jpg/230198693149104260/ed19eb3dd3eb6db534fa.jpg",
+            "params": "{\"width\":720,\"height\":1600,\"hd\":\"https:\\/\\/f58-zpg-r.zdn.vn\\/jpg\\/230198693149104260\\/ed19eb3dd3eb6db534fa.jpg\",\"is_group_layout\":0,\"contentId\":\"1000154470\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f58-zpg-r.zdn.vn/jpg/230198693149104260/ed19eb3dd3eb6db534fa.jpg', thumb='https://f58-zpg-r.zdn.vn/jpg/230198693149104260/ed19eb3dd3eb6db534fa.jpg', childnumber=0, action='', params='{\"width\":720,\"height\":1600,\"hd\":\"https:\\\\/\\\\/f58-zpg-r.zdn.vn\\\\/jpg\\\\/230198693149104260\\\\/ed19eb3dd3eb6db534fa.jpg\",\"is_group_layout\":0,\"contentId\":\"1000154470\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338474995252",
+        "uidFrom": "0",
+        "cliMsgId": "1740116117567",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey vừa thu hồi:",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338475034311",
+        "uidFrom": "0",
+        "cliMsgId": "1740116117630",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f63-zpg-r.zdn.vn/8991328992789773700/8b423da60470ba2ee361.jpg",
+            "thumb": "https://t-f63-zpg-r.zdn.vn/480/8991328992789773700/8b423da60470ba2ee361.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":720,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f63-zpg-r.zdn.vn\\/8991328992789773700\\/8b423da60470ba2ee361.jpg\",\"hdSize\":344622,\"height\":1600}"
+        },
+        "text": "Message(title='', description='', href='https://f63-zpg-r.zdn.vn/8991328992789773700/8b423da60470ba2ee361.jpg', thumb='https://t-f63-zpg-r.zdn.vn/480/8991328992789773700/8b423da60470ba2ee361.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":720,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f63-zpg-r.zdn.vn\\\\/8991328992789773700\\\\/8b423da60470ba2ee361.jpg\",\"hdSize\":344622,\"height\":1600}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338476864125",
+        "uidFrom": "0",
+        "cliMsgId": "1740116160391",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Đã bật chức năng đọc tin nhắn thu hồi cho nhóm này.",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338477014507",
+        "uidFrom": "8589403679720104297",
+        "cliMsgId": "1740116162807",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey ừ m thử để chữ all thêm mấy giây đi là bt",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338477364819",
+        "uidFrom": "0",
+        "cliMsgId": "1740116170744",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Nguyễn Quốc Việt thu hồi gì đó thử đi",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338477816390",
+        "uidFrom": "0",
+        "cliMsgId": "1740116181016",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Lao Gia Bảo message thường, all chỗ nào",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338477891389",
+        "uidFrom": "8765760137909598972",
+        "cliMsgId": "1740116182817",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey khủng bố quảng cáo",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338480333937",
+        "uidFrom": "0",
+        "cliMsgId": "1740116238847",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f63-zpg-r.zdn.vn/jpg/8820431497870900840/6b47670155d7eb89b2c6.jpg",
+            "thumb": "https://f63-zpg-r.zdn.vn/jpg/8820431497870900840/6b47670155d7eb89b2c6.jpg",
+            "params": "{\"width\":720,\"height\":1600,\"hd\":\"https:\\/\\/f63-zpg-r.zdn.vn\\/jpg\\/8820431497870900840\\/6b47670155d7eb89b2c6.jpg\",\"is_group_layout\":0,\"contentId\":\"1000154542\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f63-zpg-r.zdn.vn/jpg/8820431497870900840/6b47670155d7eb89b2c6.jpg', thumb='https://f63-zpg-r.zdn.vn/jpg/8820431497870900840/6b47670155d7eb89b2c6.jpg', childnumber=0, action='', params='{\"width\":720,\"height\":1600,\"hd\":\"https:\\\\/\\\\/f63-zpg-r.zdn.vn\\\\/jpg\\\\/8820431497870900840\\\\/6b47670155d7eb89b2c6.jpg\",\"is_group_layout\":0,\"contentId\":\"1000154542\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338480374534",
+        "uidFrom": "0",
+        "cliMsgId": "1740116240740",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey vừa thu hồi:",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338480418366",
+        "uidFrom": "0",
+        "cliMsgId": "1740116240810",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f65-zpg-r.zdn.vn/467534579416610707/6bb84d287efec0a099ef.jpg",
+            "thumb": "https://t-f65-zpg-r.zdn.vn/480/467534579416610707/6bb84d287efec0a099ef.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":270,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f65-zpg-r.zdn.vn\\/467534579416610707\\/6bb84d287efec0a099ef.jpg\",\"hdSize\":344622,\"height\":600}"
+        },
+        "text": "Message(title='', description='', href='https://f65-zpg-r.zdn.vn/467534579416610707/6bb84d287efec0a099ef.jpg', thumb='https://t-f65-zpg-r.zdn.vn/480/467534579416610707/6bb84d287efec0a099ef.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":270,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f65-zpg-r.zdn.vn\\\\/467534579416610707\\\\/6bb84d287efec0a099ef.jpg\",\"hdSize\":344622,\"height\":600}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338480418421",
+        "uidFrom": "0",
+        "cliMsgId": "1740116241553",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey vừa thu hồi: @Kiên Lowkey vừa thu hồi: Ai mượn bạn nói mà cái địt mẹ bạn lúc lồn nào cũng “aI hỎi?”. Là tôi, tôi đã hỏi. Thật là một cực hình khi phải nặng gánh trách nhiệm của một kẻ tội đồ đã đưa ra câu hỏi và giấu mình vào ngôi thứ ba. Trách nhiệm nặng như quả đất, đặt vào đôi bờ vai nhỏ bé của tôi. Nó như đè nát thân tâm tôi, nó rằng xé con người tôi bởi sức nặng khủng khiếp của Kẻ Đã Hỏi. Thật là một cực hình, quả là địa ngục trần gian, đúng là tra tấn man rợn. Nhưng cuối cùng, tôi cũng được giải phóng khỏi chuỗi ngày đau khổ đó. Đúng, là tôi, tôi đã hỏi, có vấn đề gì không?",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338481199319",
+        "uidFrom": "0",
+        "cliMsgId": "1740116258864",
+        "msgType": "webchat",
+        "content": {},
+        "text": "má quên thêm message_object cái nó lỗi tùm lum",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338481589349",
+        "uidFrom": "0",
+        "cliMsgId": "1740116268212",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f52-zpg-r.zdn.vn/3745603476526771344/f442106622b09ceec5a1.jpg",
+            "thumb": "https://t-f52-zpg-r.zdn.vn/480/3745603476526771344/f442106622b09ceec5a1.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f52-zpg-r.zdn.vn\\/3745603476526771344\\/f442106622b09ceec5a1.jpg\",\"hdSize\":344622,\"height\":760}"
+        },
+        "text": "Message(title='@Nguyễn Đức Điệp', description='', href='https://f52-zpg-r.zdn.vn/3745603476526771344/f442106622b09ceec5a1.jpg', thumb='https://t-f52-zpg-r.zdn.vn/480/3745603476526771344/f442106622b09ceec5a1.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f52-zpg-r.zdn.vn\\\\/3745603476526771344\\\\/f442106622b09ceec5a1.jpg\",\"hdSize\":344622,\"height\":760}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338482093349",
+        "uidFrom": "0",
+        "cliMsgId": "1740116280456",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey vừa thu hồi:",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338482136450",
+        "uidFrom": "0",
+        "cliMsgId": "1740116280550",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f63-zpg-r.zdn.vn/8691747049754183074/187fb8fe892837766e39.jpg",
+            "thumb": "https://t-f63-zpg-r.zdn.vn/480/8691747049754183074/187fb8fe892837766e39.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":597,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f63-zpg-r.zdn.vn\\/8691747049754183074\\/187fb8fe892837766e39.jpg\",\"hdSize\":344622,\"height\":227}"
+        },
+        "text": "Message(title='@Nguyễn Đức Điệp', description='', href='https://f63-zpg-r.zdn.vn/8691747049754183074/187fb8fe892837766e39.jpg', thumb='https://t-f63-zpg-r.zdn.vn/480/8691747049754183074/187fb8fe892837766e39.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":597,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f63-zpg-r.zdn.vn\\\\/8691747049754183074\\\\/187fb8fe892837766e39.jpg\",\"hdSize\":344622,\"height\":227}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338482440349",
+        "uidFrom": "4055198221331487516",
+        "cliMsgId": "1740116287938",
+        "msgType": "webchat",
+        "content": {},
+        "text": "thuê bot kiểu gì",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338482852417",
+        "uidFrom": "0",
+        "cliMsgId": "1740116297358",
+        "msgType": "webchat",
+        "content": {},
+        "text": "thuê làm gì",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338483026045",
+        "uidFrom": "0",
+        "cliMsgId": "1740116301399",
+        "msgType": "webchat",
+        "content": {},
+        "text": "mua r chạy luôn",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338483132411",
+        "uidFrom": "0",
+        "cliMsgId": "1740116303818",
+        "msgType": "chat.sticker",
+        "content": {
+            "id": 18,
+            "catId": 0,
+            "type": 2,
+            "extInfo": null
+        },
+        "text": "Message(id=18, catId=0, type=2, extInfo=None)",
+        "params": null,
+        "id": 18,
+        "catId": 0
+    },
+    {
+        "msgId": "6338483386112",
+        "uidFrom": "0",
+        "cliMsgId": "1740116309648",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".detail",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338483392329",
+        "uidFrom": "0",
+        "cliMsgId": "1740116310124",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338483386112,
+                    "cMsgID": 1740116309648,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338483386112, 'cMsgID': 1740116309648, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338483538924",
+        "uidFrom": "4055198221331487516",
+        "cliMsgId": "1740116312634",
+        "msgType": "webchat",
+        "content": {},
+        "text": "thuê tối ưu chi phí hơn",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338483538951",
+        "uidFrom": "0",
+        "cliMsgId": "1740116311769",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f59-zpg-r.zdn.vn/8267635709769083817/bbbd24451393adcdf482.jpg",
+            "thumb": "https://t-f59-zpg-r.zdn.vn/480/8267635709769083817/bbbd24451393adcdf482.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f59-zpg-r.zdn.vn\\/8267635709769083817\\/bbbd24451393adcdf482.jpg\",\"hdSize\":344622,\"height\":2100}"
+        },
+        "text": "Message(title='', description='', href='https://f59-zpg-r.zdn.vn/8267635709769083817/bbbd24451393adcdf482.jpg', thumb='https://t-f59-zpg-r.zdn.vn/480/8267635709769083817/bbbd24451393adcdf482.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f59-zpg-r.zdn.vn\\\\/8267635709769083817\\\\/bbbd24451393adcdf482.jpg\",\"hdSize\":344622,\"height\":2100}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338485363327",
+        "uidFrom": "0",
+        "cliMsgId": "1740116355883",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".qruser",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338485357796",
+        "uidFrom": "0",
+        "cliMsgId": "1740116356364",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338485363327,
+                    "cMsgID": 1740116355883,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338485363327, 'cMsgID': 1740116355883, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338485392418",
+        "uidFrom": "0",
+        "cliMsgId": "1740116356889",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f57-zpg-r.zdn.vn/4033443693000321685/3186a8f09d2623787a37.jpg",
+            "thumb": "https://t-f57-zpg-r.zdn.vn/480/4033443693000321685/3186a8f09d2623787a37.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2560,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f57-zpg-r.zdn.vn\\/4033443693000321685\\/3186a8f09d2623787a37.jpg\",\"hdSize\":344622,\"height\":2560}"
+        },
+        "text": "Message(title='@Kiên Lowkey Đây là mã QR code của bạn', description='', href='https://f57-zpg-r.zdn.vn/4033443693000321685/3186a8f09d2623787a37.jpg', thumb='https://t-f57-zpg-r.zdn.vn/480/4033443693000321685/3186a8f09d2623787a37.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2560,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f57-zpg-r.zdn.vn\\\\/4033443693000321685\\\\/3186a8f09d2623787a37.jpg\",\"hdSize\":344622,\"height\":2560}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338485535922",
+        "uidFrom": "0",
+        "cliMsgId": "1740116359924",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".qr ~ Cung Cấp Source Chất Lượng \n\n⓵ Source VXK Zalo Bot\n💳 : 448.000 VNĐ | Có Tiền Thì Làm Phiền Thiên Hạ\n> Đôi Lời - Project Này Đầy Đủ Chức Năng, Game Giải Trí, Quản Lý Nhóm, Commands (90+) /-ok\n• Được Support Tận Giường, Sẽ Không Update Nữa Nên Giá Vẫn Giữ\n\n🔗 Group Zalo Dev&Test Bot: https://zalo.me/g/dgbqdl384\n\n> Ưng Thì Liên Hệ Ngay:\n\n• Zalo: 034.586.4723\n• Facebook: /vuxuankiendzvcl\n• Telegram: @xkprj or t.me/xkprj\n\n🔔 Notification @@\nXin Phép Giấu Tên Con Chó ( Never Give Up )\nCó Mấy Cái Api Lỏ Thì Cứ Khoe Lên Khoe Xuống, Mồm Nói Bố Dùng WormGPT Của Dương Công Bằng, Bố Show Api Gemini Ra Thì Khoe Api Check Acc Liên Quân Mobile, Check Thì Đéo Thấy Đâu Mà Acc Check Thì: Tướng 0, Level 0, Skin 0\nÓc Chó Đến Thế Là Cùng Anh Em Ạ =))",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338485535854",
+        "uidFrom": "0",
+        "cliMsgId": "1740116360275",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338485535922,
+                    "cMsgID": 1740116359924,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338485535922, 'cMsgID': 1740116359924, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338485608646",
+        "uidFrom": "0",
+        "cliMsgId": "1740116361750",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f67-zpg-r.zdn.vn/2632467984073764713/101135f60020be7ee731.jpg",
+            "thumb": "https://t-f67-zpg-r.zdn.vn/480/2632467984073764713/101135f60020be7ee731.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":1600,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f67-zpg-r.zdn.vn\\/2632467984073764713\\/101135f60020be7ee731.jpg\",\"hdSize\":344622,\"height\":1600}"
+        },
+        "text": "Message(title='', description='', href='https://f67-zpg-r.zdn.vn/2632467984073764713/101135f60020be7ee731.jpg', thumb='https://t-f67-zpg-r.zdn.vn/480/2632467984073764713/101135f60020be7ee731.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":1600,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f67-zpg-r.zdn.vn\\\\/2632467984073764713\\\\/101135f60020be7ee731.jpg\",\"hdSize\":344622,\"height\":1600}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338485815819",
+        "uidFrom": "0",
+        "cliMsgId": "1740116366507",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".readqr",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338485797431",
+        "uidFrom": "0",
+        "cliMsgId": "1740116366879",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338485815819,
+                    "cMsgID": 1740116366507,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338485815819, 'cMsgID': 1740116366507, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338485822941",
+        "uidFrom": "0",
+        "cliMsgId": "1740116366943",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Đợi bố tí",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338485865320",
+        "uidFrom": "0",
+        "cliMsgId": "1740116368385",
+        "msgType": "webchat",
+        "content": {},
+        "text": "‾ Cung C蘯･p Source Ch蘯･t Lﾆｰ盻｣ng 笂ｵ Source VXK Zalo Bot 💳 : 448.000 VNĐ | Có Tiền Thì Làm Phiền Thiên Hạ > Đôi Lời - Project Này Đầy Đủ Chức Năng, Game Giải Trí, Quản Lý Nhóm, Commands (90+) /-ok • Được Support Tận Giường, Sẽ Không Update Nữa Nên Giá Vẫn Giữ 🔗 Group Zalo Dev&Test Bot: https://zalo.me/g/dgbqdl384 > Ưng Thì Liên Hệ Ngay: • Zalo: 034.586.4723 • Facebook: /vuxuankiendzvcl • Telegram: @xkprj or t.me/xkprj 🔔 Notification @@ Xin Phép Giấu Tên Con Chó ( Never Give Up ) Có Mấy Cái Api Lỏ Thì Cứ Khoe Lên Khoe Xuống, Mồm Nói Bố Dùng WormGPT Của Dương Công Bằng, Bố Show Api Gemini Ra Thì Khoe Api Check Acc Liên Quân Mobile, Check Thì Đéo Thấy Đâu Mà Acc Check Thì: Tướng 0, Level 0, Skin 0 Óc Chó Đến Thế Là Cùng Anh Em Ạ =))",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338486107723",
+        "uidFrom": "0",
+        "cliMsgId": "1740116373317",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "thumb": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "params": "{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\"source\\\":7,\\\"keyword\\\":\\\"\\\",\\\"contentID\\\":\\\"1740060618998\\\",\\\"send_method\\\":0}\",\"webp\":{\"url\":\"https:\\/\\/media-ten.z-cdn.me\\/aYypTXN15ggAAAAM\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}"
+        },
+        "text": "Message(title='', description='', href='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', thumb='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', childnumber=0, action='', params='{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\\\"source\\\\\":7,\\\\\"keyword\\\\\":\\\\\"\\\\\",\\\\\"contentID\\\\\":\\\\\"1740060618998\\\\\",\\\\\"send_method\\\\\":0}\",\"webp\":{\"url\":\"https:\\\\/\\\\/media-ten.z-cdn.me\\\\/aYypTXN15ggAAAAM\\\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338486239784",
+        "uidFrom": "0",
+        "cliMsgId": "1740116376428",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".stk",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338486243985",
+        "uidFrom": "0",
+        "cliMsgId": "1740116376794",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338486239784,
+                    "cMsgID": 1740116376428,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338486239784, 'cMsgID': 1740116376428, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338486251930",
+        "uidFrom": "0",
+        "cliMsgId": "1740116377105",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f67-zpg-r.zdn.vn/2632467984073764713/101135f60020be7ee731.webp",
+            "thumb": "https://f67-zpg-r.zdn.vn/2632467984073764713/101135f60020be7ee731.webp",
+            "params": "{\"thumb_width\":250,\"thumb_height\":250,\"width\":250,\"contentId\":\"1740116377105\",\"webp\":{\"width\":250,\"url\":\"https:\\/\\/f67-zpg-r.zdn.vn\\/2632467984073764713\\/101135f60020be7ee731.webp\",\"height\":250},\"hd\":\"https:\\/\\/f67-zpg-r.zdn.vn\\/2632467984073764713\\/101135f60020be7ee731.webp\",\"height\":250}"
+        },
+        "text": "Message(title='', description='', href='https://f67-zpg-r.zdn.vn/2632467984073764713/101135f60020be7ee731.webp', thumb='https://f67-zpg-r.zdn.vn/2632467984073764713/101135f60020be7ee731.webp', childnumber=0, action='', params='{\"thumb_width\":250,\"thumb_height\":250,\"width\":250,\"contentId\":\"1740116377105\",\"webp\":{\"width\":250,\"url\":\"https:\\\\/\\\\/f67-zpg-r.zdn.vn\\\\/2632467984073764713\\\\/101135f60020be7ee731.webp\",\"height\":250},\"hd\":\"https:\\\\/\\\\/f67-zpg-r.zdn.vn\\\\/2632467984073764713\\\\/101135f60020be7ee731.webp\",\"height\":250}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338486970888",
+        "uidFrom": "0",
+        "cliMsgId": "1740116393606",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".qr",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338486948648",
+        "uidFrom": "0",
+        "cliMsgId": "1740116394061",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338486970888,
+                    "cMsgID": 1740116393606,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338486970888, 'cMsgID': 1740116393606, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338487012312",
+        "uidFrom": "0",
+        "cliMsgId": "1740116395352",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f66-zpg-r.zdn.vn/8818805787892549678/8518a00c94da2a8473cb.jpg",
+            "thumb": "https://t-f66-zpg-r.zdn.vn/480/8818805787892549678/8518a00c94da2a8473cb.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":1600,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f66-zpg-r.zdn.vn\\/8818805787892549678\\/8518a00c94da2a8473cb.jpg\",\"hdSize\":344622,\"height\":1600}"
+        },
+        "text": "Message(title='', description='', href='https://f66-zpg-r.zdn.vn/8818805787892549678/8518a00c94da2a8473cb.jpg', thumb='https://t-f66-zpg-r.zdn.vn/480/8818805787892549678/8518a00c94da2a8473cb.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":1600,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f66-zpg-r.zdn.vn\\\\/8818805787892549678\\\\/8518a00c94da2a8473cb.jpg\",\"hdSize\":344622,\"height\":1600}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338487406208",
+        "uidFrom": "0",
+        "cliMsgId": "1740116403842",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f51-zpg-r.zdn.vn/jpg/5871170177447749584/72d673345effe0a1b9ee.jpg",
+            "thumb": "https://f51-zpg-r.zdn.vn/jpg/5871170177447749584/72d673345effe0a1b9ee.jpg",
+            "params": "{\"width\":128,\"height\":128,\"hd\":\"https:\\/\\/f51-zpg-r.zdn.vn\\/jpg\\/5871170177447749584\\/72d673345effe0a1b9ee.jpg\",\"is_group_layout\":0,\"contentId\":\"1000154471\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f51-zpg-r.zdn.vn/jpg/5871170177447749584/72d673345effe0a1b9ee.jpg', thumb='https://f51-zpg-r.zdn.vn/jpg/5871170177447749584/72d673345effe0a1b9ee.jpg', childnumber=0, action='', params='{\"width\":128,\"height\":128,\"hd\":\"https:\\\\/\\\\/f51-zpg-r.zdn.vn\\\\/jpg\\\\/5871170177447749584\\\\/72d673345effe0a1b9ee.jpg\",\"is_group_layout\":0,\"contentId\":\"1000154471\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338487489131",
+        "uidFrom": "0",
+        "cliMsgId": "1740116405819",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".qr",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338487476183",
+        "uidFrom": "0",
+        "cliMsgId": "1740116406114",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338487489131,
+                    "cMsgID": 1740116405819,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338487489131, 'cMsgID': 1740116405819, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338487553109",
+        "uidFrom": "0",
+        "cliMsgId": "1740116407473",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f51-zpg-r.zdn.vn/4795263949944008550/7d1a0b830055be0be744.jpg",
+            "thumb": "https://t-f51-zpg-r.zdn.vn/480/4795263949944008550/7d1a0b830055be0be744.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":1600,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f51-zpg-r.zdn.vn\\/4795263949944008550\\/7d1a0b830055be0be744.jpg\",\"hdSize\":344622,\"height\":1600}"
+        },
+        "text": "Message(title='', description='', href='https://f51-zpg-r.zdn.vn/4795263949944008550/7d1a0b830055be0be744.jpg', thumb='https://t-f51-zpg-r.zdn.vn/480/4795263949944008550/7d1a0b830055be0be744.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":1600,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f51-zpg-r.zdn.vn\\\\/4795263949944008550\\\\/7d1a0b830055be0be744.jpg\",\"hdSize\":344622,\"height\":1600}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338487699403",
+        "uidFrom": "0",
+        "cliMsgId": "1740116410788",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".readqr",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338487698794",
+        "uidFrom": "0",
+        "cliMsgId": "1740116411084",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338487699403,
+                    "cMsgID": 1740116410788,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338487699403, 'cMsgID': 1740116410788, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338487684013",
+        "uidFrom": "0",
+        "cliMsgId": "1740116411132",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Đợi bố tí",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338487765670",
+        "uidFrom": "0",
+        "cliMsgId": "1740116412451",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f56-zpg-r.zdn.vn/2036606977741964122/7cde9759a38f1dd1449e.jpg",
+            "thumb": "https://t-f56-zpg-r.zdn.vn/480/2036606977741964122/7cde9759a38f1dd1449e.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":128,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f56-zpg-r.zdn.vn\\/2036606977741964122\\/7cde9759a38f1dd1449e.jpg\",\"hdSize\":344622,\"height\":128}"
+        },
+        "text": "Message(title='', description='', href='https://f56-zpg-r.zdn.vn/2036606977741964122/7cde9759a38f1dd1449e.jpg', thumb='https://t-f56-zpg-r.zdn.vn/480/2036606977741964122/7cde9759a38f1dd1449e.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":128,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f56-zpg-r.zdn.vn\\\\/2036606977741964122\\\\/7cde9759a38f1dd1449e.jpg\",\"hdSize\":344622,\"height\":128}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488230370",
+        "uidFrom": "0",
+        "cliMsgId": "1740116423223",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".delmsg 5000",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488235048",
+        "uidFrom": "0",
+        "cliMsgId": "1740116423538",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338488230370,
+                    "cMsgID": 1740116423223,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338488230370, 'cMsgID': 1740116423223, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488238491",
+        "uidFrom": "0",
+        "cliMsgId": "1740116423689",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116366507, globalDelMsgId=6338485815819, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488238498",
+        "uidFrom": "0",
+        "cliMsgId": "1740116423744",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116423223, globalDelMsgId=6338488230370, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488238506",
+        "uidFrom": "0",
+        "cliMsgId": "1740116423820",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740113052495, globalDelMsgId=6338318895369, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488238527",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424001",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740088632240, globalDelMsgId=6337363786337, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488238534",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424103",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740113044699, globalDelMsgId=6338318458891, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488238540",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424151",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740113049210, globalDelMsgId=6338318709909, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488238544",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424200",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116405819, globalDelMsgId=6338487489131, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488238548",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424257",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740113142125, globalDelMsgId=6338323977645, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488238553",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424334",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116377105, globalDelMsgId=6338486251930, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280107",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424389",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116395352, globalDelMsgId=6338487012312, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280114",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424447",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116359924, globalDelMsgId=6338485535922, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280118",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424501",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116407473, globalDelMsgId=6338487553109, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280124",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424543",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740113049509, globalDelMsgId=6338318725674, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280128",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424597",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116376428, globalDelMsgId=6338486239784, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280132",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424649",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740113049947, globalDelMsgId=6338318750381, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280137",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424711",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116309648, globalDelMsgId=6338483386112, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280140",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424755",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116311769, globalDelMsgId=6338483538951, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280147",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424802",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116356889, globalDelMsgId=6338485392418, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280159",
+        "uidFrom": "0",
+        "cliMsgId": "1740116424882",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740088628464, globalDelMsgId=6337363775832, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280169",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425007",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116410788, globalDelMsgId=6338487699403, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280177",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425116",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740113048507, globalDelMsgId=6338318668219, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280183",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425188",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116373317, globalDelMsgId=6338486107723, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280189",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425246",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116301399, globalDelMsgId=6338483026045, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280193",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425297",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116280550, globalDelMsgId=6338482136450, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280195",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425342",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740113065043, globalDelMsgId=6338319609401, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488280198",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425394",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116303818, globalDelMsgId=6338483132411, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322671",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425447",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740113940145, globalDelMsgId=6338368767316, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322675",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425507",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740088606027, globalDelMsgId=6337363712445, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322682",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425556",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116366943, globalDelMsgId=6338485822941, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322684",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425598",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116361750, globalDelMsgId=6338485608646, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322689",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425645",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116412451, globalDelMsgId=6338487765670, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322696",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425712",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740113756787, globalDelMsgId=6338358571256, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322703",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425756",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116411132, globalDelMsgId=6338487684013, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322711",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425823",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=4055198221331487516, uidTo=2306804480080479833, clientDelMsgId=1740116312634, globalDelMsgId=6338483538924, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322721",
+        "uidFrom": "0",
+        "cliMsgId": "1740116425905",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=4055198221331487516, uidTo=2306804480080479833, clientDelMsgId=1740116287938, globalDelMsgId=6338482440349, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322736",
+        "uidFrom": "0",
+        "cliMsgId": "1740116426014",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116280456, globalDelMsgId=6338482093349, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322739",
+        "uidFrom": "0",
+        "cliMsgId": "1740116426126",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740088621700, globalDelMsgId=6337363756940, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322746",
+        "uidFrom": "0",
+        "cliMsgId": "1740116426206",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116368385, globalDelMsgId=6338485865320, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322749",
+        "uidFrom": "0",
+        "cliMsgId": "1740116426276",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116355883, globalDelMsgId=6338485363327, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488322755",
+        "uidFrom": "0",
+        "cliMsgId": "1740116426335",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740113052197, globalDelMsgId=6338318877161, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488366605",
+        "uidFrom": "0",
+        "cliMsgId": "1740116426405",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740113051865, globalDelMsgId=6338318862451, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488366613",
+        "uidFrom": "0",
+        "cliMsgId": "1740116426469",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740113937651, globalDelMsgId=6338368629754, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488366626",
+        "uidFrom": "0",
+        "cliMsgId": "1740116426562",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116403842, globalDelMsgId=6338487406208, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488366634",
+        "uidFrom": "0",
+        "cliMsgId": "1740116426663",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116393606, globalDelMsgId=6338486970888, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488366639",
+        "uidFrom": "0",
+        "cliMsgId": "1740116426734",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=790318026347075757, uidTo=2306804480080479833, clientDelMsgId=1740116297358, globalDelMsgId=6338482852417, destId=2306804480080479833)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488366644",
+        "uidFrom": "0",
+        "cliMsgId": "1740116426784",
+        "msgType": "webchat",
+        "content": {},
+        "text": "• Đã xóa 45 tin nhắn thành công!",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488643688",
+        "uidFrom": "0",
+        "cliMsgId": "1740116432937",
+        "msgType": "webchat",
+        "content": {},
+        "text": "..",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488777948",
+        "uidFrom": "0",
+        "cliMsgId": "1740116436148",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".detail",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488829710",
+        "uidFrom": "0",
+        "cliMsgId": "1740116437778",
+        "msgType": "webchat",
+        "content": {},
+        "text": "⋄ Sai Lệnh! Vui Lòng Chat: .menu hoặc .menu [số trang]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488850731",
+        "uidFrom": "4055198221331487516",
+        "cliMsgId": "1740116437872",
+        "msgType": "chat.sticker",
+        "content": {
+            "id": 46969,
+            "catId": 12003,
+            "type": 3,
+            "extInfo": null
+        },
+        "text": "Message(id=46969, catId=12003, type=3, extInfo=None)",
+        "params": null,
+        "id": 46969,
+        "catId": 12003
+    },
+    {
+        "msgId": "6338488847667",
+        "uidFrom": "0",
+        "cliMsgId": "1740116438292",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338488777948,
+                    "cMsgID": 1740116436148,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338488777948, 'cMsgID': 1740116436148, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338488957375",
+        "uidFrom": "0",
+        "cliMsgId": "1740116440128",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f48-zpg-r.zdn.vn/2709077311753730180/5e73e786ed50530e0a41.jpg",
+            "thumb": "https://t-f48-zpg-r.zdn.vn/480/2709077311753730180/5e73e786ed50530e0a41.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f48-zpg-r.zdn.vn\\/2709077311753730180\\/5e73e786ed50530e0a41.jpg\",\"hdSize\":344622,\"height\":2100}"
+        },
+        "text": "Message(title='', description='', href='https://f48-zpg-r.zdn.vn/2709077311753730180/5e73e786ed50530e0a41.jpg', thumb='https://t-f48-zpg-r.zdn.vn/480/2709077311753730180/5e73e786ed50530e0a41.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f48-zpg-r.zdn.vn\\\\/2709077311753730180\\\\/5e73e786ed50530e0a41.jpg\",\"hdSize\":344622,\"height\":2100}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338489633858",
+        "uidFrom": "0",
+        "cliMsgId": "1740116456319",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338490213314",
+        "uidFrom": "0",
+        "cliMsgId": "1740116470070",
+        "msgType": "webchat",
+        "content": {},
+        "text": "thôi đi lq",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338490500559",
+        "uidFrom": "0",
+        "cliMsgId": "1740116476964",
+        "msgType": "webchat",
+        "content": {},
+        "text": "'Không có video nào được tìm thấy cho từ khóa này.'",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338490677413",
+        "uidFrom": "0",
+        "cliMsgId": "1740116481036",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "thumb": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "params": "{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\"source\\\":7,\\\"keyword\\\":\\\"\\\",\\\"contentID\\\":\\\"1740060618998\\\",\\\"send_method\\\":0}\",\"webp\":{\"url\":\"https:\\/\\/media-ten.z-cdn.me\\/aYypTXN15ggAAAAM\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}"
+        },
+        "text": "Message(title='', description='', href='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', thumb='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', childnumber=0, action='', params='{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\\\"source\\\\\":7,\\\\\"keyword\\\\\":\\\\\"\\\\\",\\\\\"contentID\\\\\":\\\\\"1740060618998\\\\\",\\\\\"send_method\\\\\":0}\",\"webp\":{\"url\":\"https:\\\\/\\\\/media-ten.z-cdn.me\\\\/aYypTXN15ggAAAAM\\\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338547529874",
+        "uidFrom": "0",
+        "cliMsgId": "1740117905351",
+        "msgType": "chat.video.msg",
+        "content": {
+            "href": "https://i.imgur.com/cojML3Y.mp4",
+            "thumb": "None",
+            "params": "{\"duration\":6800,\"video_height\":480,\"fileSize\":0,\"video_width\":854}"
+        },
+        "text": "Message(title='13:05 | Nghỉ ngơi chút rồi tiếp tục nha! ☕\\n\\nChill một chút!!! 😌', description='', href='https://i.imgur.com/cojML3Y.mp4', thumb='None', childnumber=0, action='', params='{\"duration\":6800,\"video_height\":480,\"fileSize\":0,\"video_width\":854}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338547615195",
+        "uidFrom": "0",
+        "cliMsgId": "1740117907610",
+        "msgType": "chat.video.msg",
+        "content": {
+            "href": "https://i.imgur.com/cojML3Y.mp4",
+            "thumb": "None",
+            "params": "{\"duration\":6800,\"video_height\":480,\"fileSize\":0,\"video_width\":854}"
+        },
+        "text": "Message(title='13:05 | Nghỉ ngơi chút rồi tiếp tục nha! ☕\\n\\nChill một chút!!! 😌', description='', href='https://i.imgur.com/cojML3Y.mp4', thumb='None', childnumber=0, action='', params='{\"duration\":6800,\"video_height\":480,\"fileSize\":0,\"video_width\":854}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338632196291",
+        "uidFrom": "2914784592507076137",
+        "cliMsgId": "1740119912897",
+        "msgType": "webchat",
+        "content": {},
+        "text": "ai upp v4 k",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338633531364",
+        "uidFrom": "0",
+        "cliMsgId": "1740119941508",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".info",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338633539399",
+        "uidFrom": "0",
+        "cliMsgId": "1740119941979",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338633531364,
+                    "cMsgID": 1740119941508,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338633531364, 'cMsgID': 1740119941508, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338633658381",
+        "uidFrom": "0",
+        "cliMsgId": "1740119944206",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "thumb": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "params": "{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\"source\\\":7,\\\"keyword\\\":\\\"\\\",\\\"contentID\\\":\\\"1740060618998\\\",\\\"send_method\\\":0}\",\"webp\":{\"url\":\"https:\\/\\/media-ten.z-cdn.me\\/aYypTXN15ggAAAAM\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}"
+        },
+        "text": "Message(title='', description='', href='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', thumb='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', childnumber=0, action='', params='{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\\\"source\\\\\":7,\\\\\"keyword\\\\\":\\\\\"\\\\\",\\\\\"contentID\\\\\":\\\\\"1740060618998\\\\\",\\\\\"send_method\\\\\":0}\",\"webp\":{\"url\":\"https:\\\\/\\\\/media-ten.z-cdn.me\\\\/aYypTXN15ggAAAAM\\\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338633654617",
+        "uidFrom": "0",
+        "cliMsgId": "1740119943737",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f51-zpg-r.zdn.vn/8686866192698743274/18cd14fa712bcf75963a.jpg",
+            "thumb": "https://t-f51-zpg-r.zdn.vn/480/8686866192698743274/18cd14fa712bcf75963a.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f51-zpg-r.zdn.vn\\/8686866192698743274\\/18cd14fa712bcf75963a.jpg\",\"hdSize\":344622,\"height\":900}"
+        },
+        "text": "Message(title='', description='', href='https://f51-zpg-r.zdn.vn/8686866192698743274/18cd14fa712bcf75963a.jpg', thumb='https://t-f51-zpg-r.zdn.vn/480/8686866192698743274/18cd14fa712bcf75963a.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f51-zpg-r.zdn.vn\\\\/8686866192698743274\\\\/18cd14fa712bcf75963a.jpg\",\"hdSize\":344622,\"height\":900}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338643449571",
+        "uidFrom": "0",
+        "cliMsgId": "1740120152779",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".tagall nào có link nhóm zl mở chat đưa t test lại cái spam",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338643491296",
+        "uidFrom": "0",
+        "cliMsgId": "1740120153569",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338643449571,
+                    "cMsgID": 1740120152779,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338643449571, 'cMsgID': 1740120152779, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338643511920",
+        "uidFrom": "0",
+        "cliMsgId": "1740120154065",
+        "msgType": "webchat",
+        "content": {
+            "href": "",
+            "thumb": "",
+            "params": "{\"styles\": [{\"start\": -1, \"len\": 51, \"st\": \"b\"}], \"ver\": 0}"
+        },
+        "text": "Message(title='nào có link nhóm zl mở chat đưa t test lại cái spam', description='', href='', thumb='', childnumber=0, action='rtf', params='{\"styles\": [{\"start\": -1, \"len\": 51, \"st\": \"b\"}], \"ver\": 0}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338643618657",
+        "uidFrom": "0",
+        "cliMsgId": "1740120156627",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey vừa thu hồi: .tagall nào có link nhóm zl mở chat đưa t test lại cái spam",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338643826696",
+        "uidFrom": "0",
+        "cliMsgId": "1740120160697",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "thumb": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "params": "{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\"source\\\":7,\\\"keyword\\\":\\\"\\\",\\\"contentID\\\":\\\"1740060618998\\\",\\\"send_method\\\":0}\",\"webp\":{\"url\":\"https:\\/\\/media-ten.z-cdn.me\\/aYypTXN15ggAAAAM\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}"
+        },
+        "text": "Message(title='', description='', href='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', thumb='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', childnumber=0, action='', params='{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\\\"source\\\\\":7,\\\\\"keyword\\\\\":\\\\\"\\\\\",\\\\\"contentID\\\\\":\\\\\"1740060618998\\\\\",\\\\\"send_method\\\\\":0}\",\"webp\":{\"url\":\"https:\\\\/\\\\/media-ten.z-cdn.me\\\\/aYypTXN15ggAAAAM\\\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338644593895",
+        "uidFrom": "0",
+        "cliMsgId": "1740120176543",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".object",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338644650077",
+        "uidFrom": "0",
+        "cliMsgId": "1740120178042",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338644593895,
+                    "cMsgID": 1740120176543,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338644593895, 'cMsgID': 1740120176543, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338644651811",
+        "uidFrom": "0",
+        "cliMsgId": "1740120178247",
+        "msgType": "webchat",
+        "content": {},
+        "text": "{\n    \"ownerId\": 790318026347075757,\n    \"cliMsgId\": 1740120154065,\n    \"globalMsgId\": 6338643511920,\n    \"cliMsgType\": 1,\n    \"ts\": 1740120154143,\n    \"msg\": \"nào có link nhóm zl mở chat đưa t test lại cái spam\",\n    \"attach\": {\n        \"thumb\": \"\",\n        \"mentions\": [\n            {\n                \"uid\": 4055198221331487516,\n                \"ignoreNickname\": 0,\n                \"len\": 2,\n                \"pos\": 58,\n                \"type\": 0\n            },\n            {\n                \"uid\": 1127391452877099007,\n                \"ignoreNickname\": 0,\n                \"len\": 2,\n                \"pos\": 61,\n                \"type\": 0\n            },\n            {\n                \"uid\": 5500725620952350476,\n                \"ignoreNickname\": 0,\n                \"len\": 2,\n                \"pos\": 64,\n                \"type\": 0\n            },\n            {\n                \"uid\": 8956857073821553687,\n                \"ignoreNickname\": 0,\n                \"len\": 2,\n                \"pos\": 67,\n                \"type\": 0\n            },\n            {\n                \"uid\": 5165501165609045493,\n                \"ignoreNickname\": 0,\n                \"len\": 2,\n                \"pos\": 70,\n                \"type\": 0\n            },\n            {\n                \"uid\": 3534469989891119190,\n                \"ignoreNickname\": 0,\n                \"len\": 2,\n                \"pos\": 73,\n                \"type\": 0\n            },\n            {\n                \"uid\": 2640343051821721086,\n                \"ignoreNickname\": 0,\n                \"len\": 2,\n                \"pos\": 76,\n                \"type\": 0\n            },\n            {\n                \"uid\": 790318026347075757,\n                \"ignoreNickname\": 0,\n                \"len\": 2,\n                \"pos\": 79,\n                \"type\": 0\n            }\n        ],\n        \"description\": \"\",\n        \"action\": \"\",\n        \"childnumber\": \"0\",\n        \"href\": \"\",\n        \"title\": \"\",\n        \"params\": \"\"\n    },\n    \"fromD\": \"Kiên Lowkey\"\n}",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338647733546",
+        "uidFrom": "0",
+        "cliMsgId": "1740120242601",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/imbgst865",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvN2IwODkxYjAxY2UyZjZiY2FmZjM=",
+            "params": "{\"redirect_url\":\"\",\"src\":\"zalo.me\",\"mediaTitle\":\"TRUONGDATA -Nâng Tầm Trải Nghiệm, Tối Ưu Chi Phí❤️\",\"streamUrl\":\"\",\"type\":12,\"linkType\":12,\"artist\":\"\",\"count\":\"\",\"stream_icon\":\"\",\"mediaId\":\"\",\"video_duration\":0,\"arid\":0,\"href\":\"https:\\/\\/zalo.me\\/g\\/imbgst865\",\"owner\":{\"id\":425682506,\"avt\":\"\",\"dispname\":\"zalo.me\"},\"params\":{\"autoplay\":0},\"dimen\":{\"width\":0,\"height\":0,\"latitude\":0,\"longitude\":0,\"created_time\":0,\"file_name\":\"\",\"file_size\":0,\"has_device_info\":false},\"tType\":1,\"tWidth\":486,\"tHeight\":256,\"errorMap\":\"{}\",\"avatar\":\"https:\\/\\/s120-ava-grp-talk.zadn.vn\\/b\\/9\\/4\\/3\\/8\\/120\\/896e6d28420f2bb1de65c0556d31ce33.jpg\",\"thumb_src_type\":0,\"link_sub_type\":2}"
+        },
+        "text": "Message(title='.join https://zalo.me/g/imbgst865', description='Bấm vào đây để tham gia cộng đồng trên Zalo', href='https://zalo.me/g/imbgst865', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvN2IwODkxYjAxY2UyZjZiY2FmZjM=', childnumber=0, action='recommened.link', params='{\"redirect_url\":\"\",\"src\":\"zalo.me\",\"mediaTitle\":\"TRUONGDATA -Nâng Tầm Trải Nghiệm, Tối Ưu Chi Phí❤️\",\"streamUrl\":\"\",\"type\":12,\"linkType\":12,\"artist\":\"\",\"count\":\"\",\"stream_icon\":\"\",\"mediaId\":\"\",\"video_duration\":0,\"arid\":0,\"href\":\"https:\\\\/\\\\/zalo.me\\\\/g\\\\/imbgst865\",\"owner\":{\"id\":425682506,\"avt\":\"\",\"dispname\":\"zalo.me\"},\"params\":{\"autoplay\":0},\"dimen\":{\"width\":0,\"height\":0,\"latitude\":0,\"longitude\":0,\"created_time\":0,\"file_name\":\"\",\"file_size\":0,\"has_device_info\":false},\"tType\":1,\"tWidth\":486,\"tHeight\":256,\"errorMap\":\"{}\",\"avatar\":\"https:\\\\/\\\\/s120-ava-grp-talk.zadn.vn\\\\/b\\\\/9\\\\/4\\\\/3\\\\/8\\\\/120\\\\/896e6d28420f2bb1de65c0556d31ce33.jpg\",\"thumb_src_type\":0,\"link_sub_type\":2}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338647817962",
+        "uidFrom": "0",
+        "cliMsgId": "1740120243673",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338647733546,
+                    "cMsgID": 1740120242601,
+                    "msgType": 38
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338647733546, 'cMsgID': 1740120242601, 'msgType': 38}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338647867283",
+        "uidFrom": "0",
+        "cliMsgId": "1740120245256",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Duyệt bố đi con",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338654235492",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740120376715",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey bú",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338654975175",
+        "uidFrom": "0",
+        "cliMsgId": "1740120392282",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "thumb": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "params": "{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\"source\\\":7,\\\"keyword\\\":\\\"\\\",\\\"contentID\\\":\\\"1740060618998\\\",\\\"send_method\\\":1}\",\"webp\":{\"url\":\"https:\\/\\/media-ten.z-cdn.me\\/aYypTXN15ggAAAAM\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}"
+        },
+        "text": "Message(title='', description='', href='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', thumb='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', childnumber=0, action='', params='{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\\\"source\\\\\":7,\\\\\"keyword\\\\\":\\\\\"\\\\\",\\\\\"contentID\\\\\":\\\\\"1740060618998\\\\\",\\\\\"send_method\\\\\":1}\",\"webp\":{\"url\":\"https:\\\\/\\\\/media-ten.z-cdn.me\\\\/aYypTXN15ggAAAAM\\\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338657910738",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740120451904",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/luhzog701",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=",
+            "params": "{\"streamUrl\":\"\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"stream_icon\":\"\",\"src\":\"zalo.me\",\"artist\":\"\",\"type\":0}"
+        },
+        "text": "Message(title='https://zalo.me/g/luhzog701', description='Bấm vào đây để tham gia nhóm trên Zalo', href='https://zalo.me/g/luhzog701', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=', childnumber=0, action='recommened.link', params='{\"streamUrl\":\"\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"stream_icon\":\"\",\"src\":\"zalo.me\",\"artist\":\"\",\"type\":0}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338661281867",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740120520685",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/luhzog701",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=",
+            "params": "{\"streamUrl\":\"\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"stream_icon\":\"\",\"src\":\"zalo.me\",\"artist\":\"\",\"type\":0}"
+        },
+        "text": "Message(title='.spamgroup https://zalo.me/g/luhzog701 200', description='Bấm vào đây để tham gia nhóm trên Zalo', href='https://zalo.me/g/luhzog701', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=', childnumber=0, action='recommened.link', params='{\"streamUrl\":\"\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"stream_icon\":\"\",\"src\":\"zalo.me\",\"artist\":\"\",\"type\":0}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338662192347",
+        "uidFrom": "0",
+        "cliMsgId": "1740120539836",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/luhzog701",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=",
+            "params": "{\"redirect_url\":\"\",\"src\":\"zalo.me\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"streamUrl\":\"\",\"type\":12,\"linkType\":12,\"artist\":\"\",\"count\":\"\",\"stream_icon\":\"\",\"mediaId\":\"\",\"video_duration\":0,\"arid\":0,\"href\":\"https:\\/\\/zalo.me\\/g\\/luhzog701\",\"owner\":{\"id\":425682506,\"avt\":\"\",\"dispname\":\"zalo.me\"},\"params\":{\"autoplay\":0},\"dimen\":{\"width\":0,\"height\":0,\"latitude\":0,\"longitude\":0,\"created_time\":0,\"file_name\":\"\",\"file_size\":0,\"has_device_info\":false},\"tType\":1,\"tWidth\":486,\"tHeight\":256,\"errorMap\":\"{}\",\"avatar\":\"https:\\/\\/s120-ava-grp-talk.zadn.vn\\/4\\/e\\/2\\/a\\/2\\/120\\/82957dffeb4a8a3695a18d0b3037efb1.jpg\",\"thumb_src_type\":0,\"link_sub_type\":1}"
+        },
+        "text": "Message(title='.spamgroup https://zalo.me/g/luhzog701 300', description='Bấm vào đây để tham gia nhóm trên Zalo', href='https://zalo.me/g/luhzog701', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=', childnumber=0, action='recommened.link', params='{\"redirect_url\":\"\",\"src\":\"zalo.me\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"streamUrl\":\"\",\"type\":12,\"linkType\":12,\"artist\":\"\",\"count\":\"\",\"stream_icon\":\"\",\"mediaId\":\"\",\"video_duration\":0,\"arid\":0,\"href\":\"https:\\\\/\\\\/zalo.me\\\\/g\\\\/luhzog701\",\"owner\":{\"id\":425682506,\"avt\":\"\",\"dispname\":\"zalo.me\"},\"params\":{\"autoplay\":0},\"dimen\":{\"width\":0,\"height\":0,\"latitude\":0,\"longitude\":0,\"created_time\":0,\"file_name\":\"\",\"file_size\":0,\"has_device_info\":false},\"tType\":1,\"tWidth\":486,\"tHeight\":256,\"errorMap\":\"{}\",\"avatar\":\"https:\\\\/\\\\/s120-ava-grp-talk.zadn.vn\\\\/4\\\\/e\\\\/2\\\\/a\\\\/2\\\\/120\\\\/82957dffeb4a8a3695a18d0b3037efb1.jpg\",\"thumb_src_type\":0,\"link_sub_type\":1}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338662198487",
+        "uidFrom": "0",
+        "cliMsgId": "1740120540171",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338662192347,
+                    "cMsgID": 1740120539836,
+                    "msgType": 38
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338662192347, 'cMsgID': 1740120539836, 'msgType': 38}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338679128109",
+        "uidFrom": "6976400592879228043",
+        "cliMsgId": "1740120879250",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Ai săn đảo núi băng ko:)))",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338680411507",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740120904145",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/luhzog701",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=",
+            "params": "{\"streamUrl\":\"\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"stream_icon\":\"\",\"src\":\"zalo.me\",\"artist\":\"\",\"type\":0}"
+        },
+        "text": "Message(title='.spamgroup https://zalo.me/g/luhzog701 200', description='Bấm vào đây để tham gia nhóm trên Zalo', href='https://zalo.me/g/luhzog701', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=', childnumber=0, action='recommened.link', params='{\"streamUrl\":\"\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"stream_icon\":\"\",\"src\":\"zalo.me\",\"artist\":\"\",\"type\":0}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338680426328",
+        "uidFrom": "0",
+        "cliMsgId": "1740120905160",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338680411507,
+                    "cMsgID": 1740120904145,
+                    "msgType": 38
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338680411507, 'cMsgID': 1740120904145, 'msgType': 38}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338680435209",
+        "uidFrom": "0",
+        "cliMsgId": "1740120905213",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Quyền lồn biên giới.",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338681542951",
+        "uidFrom": "0",
+        "cliMsgId": "1740120927167",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".admin list",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338682257577",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740120940684",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/luhzog701",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=",
+            "params": "{\"streamUrl\":\"\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"stream_icon\":\"\",\"src\":\"zalo.me\",\"artist\":\"\",\"type\":0}"
+        },
+        "text": "Message(title='.spamgroup https://zalo.me/g/luhzog701 200', description='Bấm vào đây để tham gia nhóm trên Zalo', href='https://zalo.me/g/luhzog701', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=', childnumber=0, action='recommened.link', params='{\"streamUrl\":\"\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"stream_icon\":\"\",\"src\":\"zalo.me\",\"artist\":\"\",\"type\":0}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338682280201",
+        "uidFrom": "0",
+        "cliMsgId": "1740120941681",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338682257577,
+                    "cMsgID": 1740120940684,
+                    "msgType": 38
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338682257577, 'cMsgID': 1740120940684, 'msgType': 38}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338682288056",
+        "uidFrom": "0",
+        "cliMsgId": "1740120941814",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Quyền lồn biên giới.",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338682474995",
+        "uidFrom": "0",
+        "cliMsgId": "1740120945480",
+        "msgType": "webchat",
+        "content": {},
+        "text": "từ",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338692808177",
+        "uidFrom": "0",
+        "cliMsgId": "1740121148081",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=3951469842248713612, uidTo=381480650331220753, clientDelMsgId=1740121147758, globalDelMsgId=6338692794990, destId=381480650331220753)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338693374007",
+        "uidFrom": "0",
+        "cliMsgId": "1740121159205",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=3951469842248713612, uidTo=381480650331220753, clientDelMsgId=1740121158888, globalDelMsgId=6338693365954, destId=381480650331220753)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338694372965",
+        "uidFrom": "0",
+        "cliMsgId": "1740121178686",
+        "msgType": "chat.delete",
+        "content": {},
+        "text": "[Message(type=3, actionType=1, uidFrom=3951469842248713612, uidTo=381480650331220753, clientDelMsgId=1740121178430, globalDelMsgId=6338694368535, destId=381480650331220753)]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338695286201",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740121195696",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey lẹ lẽ",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338695384079",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740121197616",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/luhzog701",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=",
+            "params": "{\"streamUrl\":\"\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"stream_icon\":\"\",\"src\":\"zalo.me\",\"artist\":\"\",\"type\":0}"
+        },
+        "text": "Message(title='.spamgroup https://zalo.me/g/luhzog701 200', description='Bấm vào đây để tham gia nhóm trên Zalo', href='https://zalo.me/g/luhzog701', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=', childnumber=0, action='recommened.link', params='{\"streamUrl\":\"\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"stream_icon\":\"\",\"src\":\"zalo.me\",\"artist\":\"\",\"type\":0}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338695415191",
+        "uidFrom": "0",
+        "cliMsgId": "1740121198665",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338695384079,
+                    "cMsgID": 1740121197616,
+                    "msgType": 38
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338695384079, 'cMsgID': 1740121197616, 'msgType': 38}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338695711092",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740121203960",
+        "msgType": "webchat",
+        "content": {},
+        "text": "lên r",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338696688890",
+        "uidFrom": "0",
+        "cliMsgId": "1740121223064",
+        "msgType": "webchat",
+        "content": {},
+        "text": "ok",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338697018063",
+        "uidFrom": "0",
+        "cliMsgId": "1740121229248",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/luhzog701",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=",
+            "params": "{\"redirect_url\":\"\",\"src\":\"zalo.me\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"streamUrl\":\"\",\"type\":0,\"linkType\":0,\"artist\":\"\",\"count\":\"\",\"stream_icon\":\"\",\"mediaId\":\"\",\"video_duration\":0,\"arid\":0,\"href\":\"https:\\/\\/zalo.me\\/g\\/luhzog701\",\"tType\":1,\"tWidth\":0,\"tHeight\":0,\"local_path_thumb_link\":\"\\/storage\\/emulated\\/0\\/Android\\/data\\/com.zing.zalo\\/files\\/zalo\\/recommend_link\\/b4e712ae9b2317d2b637fb6787a47dc1.jpg\",\"thumb_src_type\":0}"
+        },
+        "text": "Message(title='.spamgroup https://zalo.me/g/luhzog701 200', description='Bấm vào đây để tham gia nhóm trên Zalo', href='https://zalo.me/g/luhzog701', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=', childnumber=0, action='recommened.link', params='{\"redirect_url\":\"\",\"src\":\"zalo.me\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"streamUrl\":\"\",\"type\":0,\"linkType\":0,\"artist\":\"\",\"count\":\"\",\"stream_icon\":\"\",\"mediaId\":\"\",\"video_duration\":0,\"arid\":0,\"href\":\"https:\\\\/\\\\/zalo.me\\\\/g\\\\/luhzog701\",\"tType\":1,\"tWidth\":0,\"tHeight\":0,\"local_path_thumb_link\":\"\\\\/storage\\\\/emulated\\\\/0\\\\/Android\\\\/data\\\\/com.zing.zalo\\\\/files\\\\/zalo\\\\/recommend_link\\\\/b4e712ae9b2317d2b637fb6787a47dc1.jpg\",\"thumb_src_type\":0}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338697021560",
+        "uidFrom": "0",
+        "cliMsgId": "1740121229709",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338697018063,
+                    "cMsgID": 1740121229248,
+                    "msgType": 38
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338697018063, 'cMsgID': 1740121229248, 'msgType': 38}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338697836186",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740121243963",
+        "msgType": "webchat",
+        "content": {},
+        "text": "stop thì ấn kiểu gì",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338698519989",
+        "uidFrom": "0",
+        "cliMsgId": "1740121257500",
+        "msgType": "chat.sticker",
+        "content": {
+            "id": 38574,
+            "catId": 11482,
+            "type": 3,
+            "extInfo": null
+        },
+        "text": "Message(id=38574, catId=11482, type=3, extInfo=None)",
+        "params": null,
+        "id": 38574,
+        "catId": 11482
+    },
+    {
+        "msgId": "6338699219445",
+        "uidFrom": "0",
+        "cliMsgId": "1740121270868",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Thưởng chỉ có nước",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338699347473",
+        "uidFrom": "0",
+        "cliMsgId": "1740121273360",
+        "msgType": "webchat",
+        "content": {},
+        "text": "đợi nó hết",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338700056022",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740121286277",
+        "msgType": "chat.sticker",
+        "content": {
+            "id": 46964,
+            "catId": 12003,
+            "type": 7,
+            "extInfo": null
+        },
+        "text": "Message(id=46964, catId=12003, type=7, extInfo=None)",
+        "params": null,
+        "id": 46964,
+        "catId": 12003
+    },
+    {
+        "msgId": "6338701302501",
+        "uidFrom": "0",
+        "cliMsgId": "1740121310748",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Thưởng nếu mà key bên nó có duyệt",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338701516534",
+        "uidFrom": "0",
+        "cliMsgId": "1740121314855",
+        "msgType": "webchat",
+        "content": {},
+        "text": "thì m ấn .leave",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338701974129",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740121323165",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Kiên Lowkey ok",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338702068574",
+        "uidFrom": "0",
+        "cliMsgId": "1740121325427",
+        "msgType": "webchat",
+        "content": {},
+        "text": "chứ k nó block là khỏi spam",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338702164645",
+        "uidFrom": "0",
+        "cliMsgId": "1740121327258",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "thumb": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "params": "{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\"source\\\":7,\\\"keyword\\\":\\\"\\\",\\\"contentID\\\":\\\"1740060618998\\\",\\\"send_method\\\":0}\",\"webp\":{\"url\":\"https:\\/\\/media-ten.z-cdn.me\\/aYypTXN15ggAAAAM\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}"
+        },
+        "text": "Message(title='', description='', href='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', thumb='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', childnumber=0, action='', params='{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\\\"source\\\\\":7,\\\\\"keyword\\\\\":\\\\\"\\\\\",\\\\\"contentID\\\\\":\\\\\"1740060618998\\\\\",\\\\\"send_method\\\\\":0}\",\"webp\":{\"url\":\"https:\\\\/\\\\/media-ten.z-cdn.me\\\\/aYypTXN15ggAAAAM\\\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338702394422",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740121331054",
+        "msgType": "webchat",
+        "content": {},
+        "text": "nod k duyệt đâu",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338705820912",
+        "uidFrom": "0",
+        "cliMsgId": "1740121396613",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f54-zpg-r.zdn.vn/jpg/7004174145081896312/b9e13cb23f63813dd872.jpg",
+            "thumb": "https://f54-zpg-r.zdn.vn/jpg/7004174145081896312/b9e13cb23f63813dd872.jpg",
+            "params": "{\"width\":720,\"height\":1600,\"hd\":\"https:\\/\\/f54-zpg-r.zdn.vn\\/jpg\\/7004174145081896312\\/b9e13cb23f63813dd872.jpg\",\"is_group_layout\":0,\"contentId\":\"1000154547\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f54-zpg-r.zdn.vn/jpg/7004174145081896312/b9e13cb23f63813dd872.jpg', thumb='https://f54-zpg-r.zdn.vn/jpg/7004174145081896312/b9e13cb23f63813dd872.jpg', childnumber=0, action='', params='{\"width\":720,\"height\":1600,\"hd\":\"https:\\\\/\\\\/f54-zpg-r.zdn.vn\\\\/jpg\\\\/7004174145081896312\\\\/b9e13cb23f63813dd872.jpg\",\"is_group_layout\":0,\"contentId\":\"1000154547\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338705913297",
+        "uidFrom": "0",
+        "cliMsgId": "1740121398686",
+        "msgType": "webchat",
+        "content": {},
+        "text": "khó nói",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338706023903",
+        "uidFrom": "0",
+        "cliMsgId": "1740121400777",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "thumb": "https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp",
+            "params": "{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\"source\\\":7,\\\"keyword\\\":\\\"\\\",\\\"contentID\\\":\\\"1740060618998\\\",\\\"send_method\\\":0}\",\"webp\":{\"url\":\"https:\\/\\/media-ten.z-cdn.me\\/aYypTXN15ggAAAAM\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}"
+        },
+        "text": "Message(title='', description='', href='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', thumb='https://media-ten.z-cdn.me/aYypTXN15ggAAAAM/skill-issue-gamescage.webp', childnumber=0, action='', params='{\"width\":220,\"height\":218,\"is_group_layout\":0,\"tracking\":\"{\\\\\"source\\\\\":7,\\\\\"keyword\\\\\":\\\\\"\\\\\",\\\\\"contentID\\\\\":\\\\\"1740060618998\\\\\",\\\\\"send_method\\\\\":0}\",\"webp\":{\"url\":\"https:\\\\/\\\\/media-ten.z-cdn.me\\\\/aYypTXN15ggAAAAM\\\\/skill-issue-gamescage.webp\",\"width\":220,\"height\":218,\"thumb\":\"\"},\"contentId\":\"1740060618998\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338706285826",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740121405296",
+        "msgType": "chat.sticker",
+        "content": {
+            "id": 46957,
+            "catId": 12002,
+            "type": 7,
+            "extInfo": null
+        },
+        "text": "Message(id=46957, catId=12002, type=7, extInfo=None)",
+        "params": null,
+        "id": 46957,
+        "catId": 12002
+    },
+    {
+        "msgId": "6338706493699",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740121409228",
+        "msgType": "webchat",
+        "content": {},
+        "text": "bảo nó out box đi",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338707062256",
+        "uidFrom": "0",
+        "cliMsgId": "1740121420496",
+        "msgType": "webchat",
+        "content": {},
+        "text": "kệ nó",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338707074880",
+        "uidFrom": "0",
+        "cliMsgId": "1740121420827",
+        "msgType": "chat.sticker",
+        "content": {
+            "id": 123,
+            "catId": 1,
+            "type": 1,
+            "extInfo": null
+        },
+        "text": "Message(id=123, catId=1, type=1, extInfo=None)",
+        "params": null,
+        "id": 123,
+        "catId": 1
+    },
+    {
+        "msgId": "6338707277694",
+        "uidFrom": "0",
+        "cliMsgId": "1740121424590",
+        "msgType": "webchat",
+        "content": {},
+        "text": "chấp spam cũng chả lag",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338707367787",
+        "uidFrom": "0",
+        "cliMsgId": "1740121426344",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".ping",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338707379651",
+        "uidFrom": "0",
+        "cliMsgId": "1740121426745",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338707367787,
+                    "cMsgID": 1740121426344,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338707367787, 'cMsgID': 1740121426344, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338707390216",
+        "uidFrom": "0",
+        "cliMsgId": "1740121426874",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Pinging Cutii Check Độ trễ >.<...🐰",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338707390230",
+        "uidFrom": "0",
+        "cliMsgId": "1740121426933",
+        "msgType": "webchat",
+        "content": {},
+        "text": "🎾 Ping Pong! Độ trễ của Bot hiện tại là: 0.06ms",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338708276252",
+        "uidFrom": "0",
+        "cliMsgId": "1740121443574",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".detail",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338708280194",
+        "uidFrom": "0",
+        "cliMsgId": "1740121443958",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338708276252,
+                    "cMsgID": 1740121443574,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338708276252, 'cMsgID': 1740121443574, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338708296042",
+        "uidFrom": "0",
+        "cliMsgId": "1740121444118",
+        "msgType": "webchat",
+        "content": {},
+        "text": "• Đã xảy ra lỗi: unhashable type: 'list'",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338715361941",
+        "uidFrom": "0",
+        "cliMsgId": "1740121577805",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".detail",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338715371299",
+        "uidFrom": "0",
+        "cliMsgId": "1740121578140",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338715361941,
+                    "cMsgID": 1740121577805,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338715361941, 'cMsgID': 1740121577805, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338716061416",
+        "uidFrom": "0",
+        "cliMsgId": "1740121591015",
+        "msgType": "webchat",
+        "content": {},
+        "text": "..",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338716064346",
+        "uidFrom": "0",
+        "cliMsgId": "1740121591378",
+        "msgType": "webchat",
+        "content": {},
+        "text": "⋄ Sai Lệnh! Vui Lòng Chat: .menu hoặc .menu [số trang]",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338716466296",
+        "uidFrom": "0",
+        "cliMsgId": "1740121598653",
+        "msgType": "webchat",
+        "content": {},
+        "text": ".detail",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338716472333",
+        "uidFrom": "0",
+        "cliMsgId": "1740121599098",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338716466296,
+                    "cMsgID": 1740121598653,
+                    "msgType": 1
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338716466296, 'cMsgID': 1740121598653, 'msgType': 1}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338716581817",
+        "uidFrom": "0",
+        "cliMsgId": "1740121600455",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f57-zpg-r.zdn.vn/9001301775930494629/e78e238f3d5e8300da4f.jpg",
+            "thumb": "https://t-f57-zpg-r.zdn.vn/480/9001301775930494629/e78e238f3d5e8300da4f.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f57-zpg-r.zdn.vn\\/9001301775930494629\\/e78e238f3d5e8300da4f.jpg\",\"hdSize\":344622,\"height\":2100}"
+        },
+        "text": "Message(title='', description='', href='https://f57-zpg-r.zdn.vn/9001301775930494629/e78e238f3d5e8300da4f.jpg', thumb='https://t-f57-zpg-r.zdn.vn/480/9001301775930494629/e78e238f3d5e8300da4f.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f57-zpg-r.zdn.vn\\\\/9001301775930494629\\\\/e78e238f3d5e8300da4f.jpg\",\"hdSize\":344622,\"height\":2100}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338717187392",
+        "uidFrom": "0",
+        "cliMsgId": "1740121612400",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/luhzog701",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=",
+            "params": "{\"redirect_url\":\"\",\"src\":\"zalo.me\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"streamUrl\":\"\",\"type\":0,\"linkType\":0,\"artist\":\"\",\"count\":\"\",\"stream_icon\":\"\",\"mediaId\":\"\",\"video_duration\":0,\"arid\":0,\"href\":\"https:\\/\\/zalo.me\\/g\\/luhzog701\",\"tType\":1,\"tWidth\":0,\"tHeight\":0,\"local_path_thumb_link\":\"\\/storage\\/emulated\\/0\\/Android\\/data\\/com.zing.zalo\\/files\\/zalo\\/recommend_link\\/b4e712ae9b2317d2b637fb6787a47dc1.jpg\",\"thumb_src_type\":0}"
+        },
+        "text": "Message(title='.spamgroup https://zalo.me/g/luhzog701 200', description='Bấm vào đây để tham gia nhóm trên Zalo', href='https://zalo.me/g/luhzog701', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=', childnumber=0, action='recommened.link', params='{\"redirect_url\":\"\",\"src\":\"zalo.me\",\"mediaTitle\":\"⭐RANDOM4K.COM⭐\",\"streamUrl\":\"\",\"type\":0,\"linkType\":0,\"artist\":\"\",\"count\":\"\",\"stream_icon\":\"\",\"mediaId\":\"\",\"video_duration\":0,\"arid\":0,\"href\":\"https:\\\\/\\\\/zalo.me\\\\/g\\\\/luhzog701\",\"tType\":1,\"tWidth\":0,\"tHeight\":0,\"local_path_thumb_link\":\"\\\\/storage\\\\/emulated\\\\/0\\\\/Android\\\\/data\\\\/com.zing.zalo\\\\/files\\\\/zalo\\\\/recommend_link\\\\/b4e712ae9b2317d2b637fb6787a47dc1.jpg\",\"thumb_src_type\":0}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338717204834",
+        "uidFrom": "0",
+        "cliMsgId": "1740121612792",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338717187392,
+                    "cMsgID": 1740121612400,
+                    "msgType": 38
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338717187392, 'cMsgID': 1740121612400, 'msgType': 38}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338718930728",
+        "uidFrom": "0",
+        "cliMsgId": "1740121645326",
+        "msgType": "webchat",
+        "content": {},
+        "text": "hài vc, tự spam xong chặn",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338721844274",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740121699951",
+        "msgType": "chat.sticker",
+        "content": {
+            "id": 46964,
+            "catId": 12003,
+            "type": 7,
+            "extInfo": null
+        },
+        "text": "Message(id=46964, catId=12003, type=7, extInfo=None)",
+        "params": null,
+        "id": 46964,
+        "catId": 12003
+    },
+    {
+        "msgId": "6338731480494",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740121881686",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/luhzog701",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=",
+            "params": "{\"avatar\":\"https:\\/\\/s120-ava-grp-talk.zadn.vn\\/4\\/e\\/2\\/a\\/2\\/120\\/82957dffeb4a8a3695a18d0b3037efb1.jpg\",\"link_sub_type\":1,\"thumb_src_type\":0,\"src\":\"zalo.me\",\"tWidth\":486,\"tHeight\":256,\"tType\":1,\"linkType\":12,\"type\":12,\"expired_time\":0,\"mediaTitle\":\"⭐RANDOM4K.COM⭐\"}"
+        },
+        "text": "Message(title='.spamgroup https://zalo.me/g/luhzog701 200', description='Bấm vào đây để tham gia nhóm trên Zalo', href='https://zalo.me/g/luhzog701', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=', childnumber=0, action='recommened.link', params='{\"avatar\":\"https:\\\\/\\\\/s120-ava-grp-talk.zadn.vn\\\\/4\\\\/e\\\\/2\\\\/a\\\\/2\\\\/120\\\\/82957dffeb4a8a3695a18d0b3037efb1.jpg\",\"link_sub_type\":1,\"thumb_src_type\":0,\"src\":\"zalo.me\",\"tWidth\":486,\"tHeight\":256,\"tType\":1,\"linkType\":12,\"type\":12,\"expired_time\":0,\"mediaTitle\":\"⭐RANDOM4K.COM⭐\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338731500840",
+        "uidFrom": "0",
+        "cliMsgId": "1740121882039",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338731480494,
+                    "cMsgID": 1740121881686,
+                    "msgType": 38
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338731480494, 'cMsgID': 1740121881686, 'msgType': 38}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338738187449",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740122006967",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f50-zpg-r.zdn.vn/jpg/427578416245583651/7694b0364be7f5b9acf6.jpg",
+            "thumb": "https://f50-zpg-r.zdn.vn/jpg/427578416245583651/7694b0364be7f5b9acf6.jpg",
+            "params": "{\"height\":2048,\"thumb_width\":648,\"thumb_height\":1406,\"tracking\":{\"subsource\":\"0\",\"source\":0},\"hd\":\"https:\\/\\/f50-zpg-r.zdn.vn\\/jpg\\/427578416245583651\\/7694b0364be7f5b9acf6.jpg\",\"width\":944,\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f50-zpg-r.zdn.vn/jpg/427578416245583651/7694b0364be7f5b9acf6.jpg', thumb='https://f50-zpg-r.zdn.vn/jpg/427578416245583651/7694b0364be7f5b9acf6.jpg', childnumber=0, action='', params='{\"height\":2048,\"thumb_width\":648,\"thumb_height\":1406,\"tracking\":{\"subsource\":\"0\",\"source\":0},\"hd\":\"https:\\\\/\\\\/f50-zpg-r.zdn.vn\\\\/jpg\\\\/427578416245583651\\\\/7694b0364be7f5b9acf6.jpg\",\"width\":944,\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338738526202",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740122013583",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Thg thiện này",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338738642426",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740122015833",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Cx là bot à",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338755625828",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740122330722",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/luhzog701",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=",
+            "params": "{\"avatar\":\"https:\\/\\/s120-ava-grp-talk.zadn.vn\\/4\\/e\\/2\\/a\\/2\\/120\\/82957dffeb4a8a3695a18d0b3037efb1.jpg\",\"link_sub_type\":1,\"thumb_src_type\":0,\"src\":\"zalo.me\",\"tWidth\":486,\"tHeight\":256,\"tType\":1,\"linkType\":12,\"type\":12,\"expired_time\":0,\"mediaTitle\":\"⭐RANDOM4K.COM⭐\"}"
+        },
+        "text": "Message(title='.spamgroup https://zalo.me/g/luhzog701 50', description='Bấm vào đây để tham gia nhóm trên Zalo', href='https://zalo.me/g/luhzog701', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=', childnumber=0, action='recommened.link', params='{\"avatar\":\"https:\\\\/\\\\/s120-ava-grp-talk.zadn.vn\\\\/4\\\\/e\\\\/2\\\\/a\\\\/2\\\\/120\\\\/82957dffeb4a8a3695a18d0b3037efb1.jpg\",\"link_sub_type\":1,\"thumb_src_type\":0,\"src\":\"zalo.me\",\"tWidth\":486,\"tHeight\":256,\"tType\":1,\"linkType\":12,\"type\":12,\"expired_time\":0,\"mediaTitle\":\"⭐RANDOM4K.COM⭐\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338755641551",
+        "uidFrom": "0",
+        "cliMsgId": "1740122331154",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338755625828,
+                    "cMsgID": 1740122330722,
+                    "msgType": 38
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338755625828, 'cMsgID': 1740122330722, 'msgType': 38}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338756213410",
+        "uidFrom": "0",
+        "cliMsgId": "1740122340443",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f52-zpg-r.zdn.vn/436767248409148658/fabc2b82e753590d0042.jpg",
+            "thumb": "https://t-f52-zpg-r.zdn.vn/480/436767248409148658/fabc2b82e753590d0042.jpg",
+            "params": "{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\/\\/b-f52-zpg-r.zdn.vn\\/436767248409148658\\/fabc2b82e753590d0042.jpg\",\"hdSize\":344622,\"height\":760}"
+        },
+        "text": "Message(title='', description='', href='https://f52-zpg-r.zdn.vn/436767248409148658/fabc2b82e753590d0042.jpg', thumb='https://t-f52-zpg-r.zdn.vn/480/436767248409148658/fabc2b82e753590d0042.jpg', childnumber=0, action='', params='{\"sendSource\":1,\"fileSize\":247671,\"thumbSize\":53932,\"width\":2000,\"convertible\":\"jxl\",\"hd\":\"https:\\\\/\\\\/b-f52-zpg-r.zdn.vn\\\\/436767248409148658\\\\/fabc2b82e753590d0042.jpg\",\"hdSize\":344622,\"height\":760}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338761599400",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740122440498",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/ujlobz998",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvYWMxMWVhMjQ5ZDc4NzcyNjJlNjk=",
+            "params": "{\"avatar\":\"https:\\/\\/s120-ava-grp-talk.zadn.vn\\/2\\/b\\/7\\/9\\/12\\/120\\/23ec3d08958d726f8c733cd9622913be.jpg\",\"link_sub_type\":2,\"thumb_src_type\":0,\"src\":\"zalo.me\",\"tWidth\":486,\"tHeight\":256,\"tType\":1,\"linkType\":12,\"type\":12,\"expired_time\":0,\"mediaTitle\":\"🤌🤌Shoprandom5k.Vn💴😛\"}"
+        },
+        "text": "Message(title='.spamgroup https://zalo.me/g/ujlobz998 300', description='Bấm vào đây để tham gia cộng đồng trên Zalo', href='https://zalo.me/g/ujlobz998', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvYWMxMWVhMjQ5ZDc4NzcyNjJlNjk=', childnumber=0, action='recommened.link', params='{\"avatar\":\"https:\\\\/\\\\/s120-ava-grp-talk.zadn.vn\\\\/2\\\\/b\\\\/7\\\\/9\\\\/12\\\\/120\\\\/23ec3d08958d726f8c733cd9622913be.jpg\",\"link_sub_type\":2,\"thumb_src_type\":0,\"src\":\"zalo.me\",\"tWidth\":486,\"tHeight\":256,\"tType\":1,\"linkType\":12,\"type\":12,\"expired_time\":0,\"mediaTitle\":\"🤌🤌Shoprandom5k.Vn💴😛\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338761634802",
+        "uidFrom": "0",
+        "cliMsgId": "1740122441055",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338761599400,
+                    "cMsgID": 1740122440498,
+                    "msgType": 38
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338761599400, 'cMsgID': 1740122440498, 'msgType': 38}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338763109097",
+        "uidFrom": "2581234878661088392",
+        "cliMsgId": "1740122468208",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Trần Thăng là j",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338767896559",
+        "uidFrom": "2914784592507076137",
+        "cliMsgId": "1740122555691",
+        "msgType": "webchat",
+        "content": {},
+        "text": "ai săn levi kéo về hydra k",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338770825438",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740122609277",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/ujlobz998",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvYWMxMWVhMjQ5ZDc4NzcyNjJlNjk=",
+            "params": "{\"avatar\":\"https:\\/\\/s120-ava-grp-talk.zadn.vn\\/2\\/b\\/7\\/9\\/12\\/120\\/23ec3d08958d726f8c733cd9622913be.jpg\",\"link_sub_type\":2,\"thumb_src_type\":0,\"src\":\"zalo.me\",\"tWidth\":486,\"tHeight\":256,\"tType\":1,\"linkType\":12,\"type\":12,\"expired_time\":0,\"mediaTitle\":\"🤌🤌Shoprandom5k.Vn💴😛\"}"
+        },
+        "text": "Message(title='.spamgroup https://zalo.me/g/ujlobz998 300', description='Bấm vào đây để tham gia cộng đồng trên Zalo', href='https://zalo.me/g/ujlobz998', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvYWMxMWVhMjQ5ZDc4NzcyNjJlNjk=', childnumber=0, action='recommened.link', params='{\"avatar\":\"https:\\\\/\\\\/s120-ava-grp-talk.zadn.vn\\\\/2\\\\/b\\\\/7\\\\/9\\\\/12\\\\/120\\\\/23ec3d08958d726f8c733cd9622913be.jpg\",\"link_sub_type\":2,\"thumb_src_type\":0,\"src\":\"zalo.me\",\"tWidth\":486,\"tHeight\":256,\"tType\":1,\"linkType\":12,\"type\":12,\"expired_time\":0,\"mediaTitle\":\"🤌🤌Shoprandom5k.Vn💴😛\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338770835817",
+        "uidFrom": "0",
+        "cliMsgId": "1740122609634",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338770825438,
+                    "cMsgID": 1740122609277,
+                    "msgType": 38
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338770825438, 'cMsgID': 1740122609277, 'msgType': 38}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338780980497",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740122794465",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/luhzog701",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=",
+            "params": "{\"avatar\":\"https:\\/\\/s120-ava-grp-talk.zadn.vn\\/4\\/e\\/2\\/a\\/2\\/120\\/82957dffeb4a8a3695a18d0b3037efb1.jpg\",\"link_sub_type\":1,\"thumb_src_type\":0,\"src\":\"zalo.me\",\"tWidth\":486,\"tHeight\":256,\"tType\":1,\"linkType\":12,\"type\":12,\"expired_time\":0,\"mediaTitle\":\"⭐RANDOM4K.COM⭐\"}"
+        },
+        "text": "Message(title='.spamgroup https://zalo.me/g/luhzog701 50', description='Bấm vào đây để tham gia nhóm trên Zalo', href='https://zalo.me/g/luhzog701', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvZWY1MjkxZWFkOWI0MzNlYTZhYTU=', childnumber=0, action='recommened.link', params='{\"avatar\":\"https:\\\\/\\\\/s120-ava-grp-talk.zadn.vn\\\\/4\\\\/e\\\\/2\\\\/a\\\\/2\\\\/120\\\\/82957dffeb4a8a3695a18d0b3037efb1.jpg\",\"link_sub_type\":1,\"thumb_src_type\":0,\"src\":\"zalo.me\",\"tWidth\":486,\"tHeight\":256,\"tType\":1,\"linkType\":12,\"type\":12,\"expired_time\":0,\"mediaTitle\":\"⭐RANDOM4K.COM⭐\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338781017228",
+        "uidFrom": "0",
+        "cliMsgId": "1740122795103",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338780980497,
+                    "cMsgID": 1740122794465,
+                    "msgType": 38
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338780980497, 'cMsgID': 1740122794465, 'msgType': 38}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338785241833",
+        "uidFrom": "3534469989891119190",
+        "cliMsgId": "1740122871888",
+        "msgType": "chat.recommended",
+        "content": {
+            "href": "https://zalo.me/g/ujlobz998",
+            "thumb": "https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvYWMxMWVhMjQ5ZDc4NzcyNjJlNjk=",
+            "params": "{\"avatar\":\"https:\\/\\/s120-ava-grp-talk.zadn.vn\\/2\\/b\\/7\\/9\\/12\\/120\\/23ec3d08958d726f8c733cd9622913be.jpg\",\"link_sub_type\":2,\"thumb_src_type\":0,\"src\":\"zalo.me\",\"tWidth\":486,\"tHeight\":256,\"tType\":1,\"linkType\":12,\"type\":12,\"expired_time\":0,\"mediaTitle\":\"🤌🤌Shoprandom5k.Vn💴😛\"}"
+        },
+        "text": "Message(title='.leave https://zalo.me/g/ujlobz998', description='Bấm vào đây để tham gia cộng đồng trên Zalo', href='https://zalo.me/g/ujlobz998', thumb='https://photo-link-talk.zadn.vn/photolinkv2/720/aHR0cHM6Ly9xci56YWxvLm1lL3NsLzIvYWMxMWVhMjQ5ZDc4NzcyNjJlNjk=', childnumber=0, action='recommened.link', params='{\"avatar\":\"https:\\\\/\\\\/s120-ava-grp-talk.zadn.vn\\\\/2\\\\/b\\\\/7\\\\/9\\\\/12\\\\/120\\\\/23ec3d08958d726f8c733cd9622913be.jpg\",\"link_sub_type\":2,\"thumb_src_type\":0,\"src\":\"zalo.me\",\"tWidth\":486,\"tHeight\":256,\"tType\":1,\"linkType\":12,\"type\":12,\"expired_time\":0,\"mediaTitle\":\"🤌🤌Shoprandom5k.Vn💴😛\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338785256723",
+        "uidFrom": "0",
+        "cliMsgId": "1740122872392",
+        "msgType": "chat.reaction",
+        "content": {
+            "rMsg": [
+                {
+                    "gMsgID": 6338785241833,
+                    "cMsgID": 1740122871888,
+                    "msgType": 38
+                }
+            ],
+            "rIcon": "/-ok",
+            "rType": 75,
+            "source": 6
+        },
+        "text": "Message(rMsg=[{'gMsgID': 6338785241833, 'cMsgID': 1740122871888, 'msgType': 38}], rIcon='/-ok', rType=75, source=6)",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338832164627",
+        "uidFrom": "7006383298468609889",
+        "cliMsgId": "1740123709790",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Ai săn đảo rồng ko",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338834816782",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123756801",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f62-zpg-r.zdn.vn/jpg/997333050703969705/9247948ef75e4900104f.jpg",
+            "thumb": "https://f62-zpg-r.zdn.vn/jpg/997333050703969705/9247948ef75e4900104f.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":0,\"total_item_in_group\":16,\"contentId\":\"836\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f62-zpg-r.zdn.vn/jpg/997333050703969705/9247948ef75e4900104f.jpg', thumb='https://f62-zpg-r.zdn.vn/jpg/997333050703969705/9247948ef75e4900104f.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":0,\"total_item_in_group\":16,\"contentId\":\"836\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338834830840",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123757047",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f56-zpg-r.zdn.vn/jpg/4023313066776862249/a0c8bd0bdedb608539ca.jpg",
+            "thumb": "https://f56-zpg-r.zdn.vn/jpg/4023313066776862249/a0c8bd0bdedb608539ca.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":1,\"total_item_in_group\":16,\"contentId\":\"838\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f56-zpg-r.zdn.vn/jpg/4023313066776862249/a0c8bd0bdedb608539ca.jpg', thumb='https://f56-zpg-r.zdn.vn/jpg/4023313066776862249/a0c8bd0bdedb608539ca.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":1,\"total_item_in_group\":16,\"contentId\":\"838\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338834844085",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123757255",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f49-zpg-r.zdn.vn/jpg/2285884970753898273/f422bd9cde4c6012395d.jpg",
+            "thumb": "https://f49-zpg-r.zdn.vn/jpg/2285884970753898273/f422bd9cde4c6012395d.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":2,\"total_item_in_group\":16,\"contentId\":\"839\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f49-zpg-r.zdn.vn/jpg/2285884970753898273/f422bd9cde4c6012395d.jpg', thumb='https://f49-zpg-r.zdn.vn/jpg/2285884970753898273/f422bd9cde4c6012395d.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":2,\"total_item_in_group\":16,\"contentId\":\"839\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338834861925",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123757508",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f58-zpg-r.zdn.vn/jpg/2275551719713828672/7499403523e59dbbc4f4.jpg",
+            "thumb": "https://f58-zpg-r.zdn.vn/jpg/2275551719713828672/7499403523e59dbbc4f4.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":3,\"total_item_in_group\":16,\"contentId\":\"840\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f58-zpg-r.zdn.vn/jpg/2275551719713828672/7499403523e59dbbc4f4.jpg', thumb='https://f58-zpg-r.zdn.vn/jpg/2275551719713828672/7499403523e59dbbc4f4.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":3,\"total_item_in_group\":16,\"contentId\":\"840\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338834871645",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123757677",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f51-zpg-r.zdn.vn/jpg/6294663293530288863/431b58b03b60853edc71.jpg",
+            "thumb": "https://f51-zpg-r.zdn.vn/jpg/6294663293530288863/431b58b03b60853edc71.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":4,\"total_item_in_group\":16,\"contentId\":\"841\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f51-zpg-r.zdn.vn/jpg/6294663293530288863/431b58b03b60853edc71.jpg', thumb='https://f51-zpg-r.zdn.vn/jpg/6294663293530288863/431b58b03b60853edc71.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":4,\"total_item_in_group\":16,\"contentId\":\"841\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338834915868",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123758263",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f57-zpg-r.zdn.vn/jpg/8946678931521970069/4370eeef8d3f33616a2e.jpg",
+            "thumb": "https://f57-zpg-r.zdn.vn/jpg/8946678931521970069/4370eeef8d3f33616a2e.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":6,\"total_item_in_group\":16,\"contentId\":\"843\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f57-zpg-r.zdn.vn/jpg/8946678931521970069/4370eeef8d3f33616a2e.jpg', thumb='https://f57-zpg-r.zdn.vn/jpg/8946678931521970069/4370eeef8d3f33616a2e.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":6,\"total_item_in_group\":16,\"contentId\":\"843\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338834915306",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123758036",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f58-zpg-r.zdn.vn/jpg/6547931066087275058/4e0b27ad447dfa23a36c.jpg",
+            "thumb": "https://f58-zpg-r.zdn.vn/jpg/6547931066087275058/4e0b27ad447dfa23a36c.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":5,\"total_item_in_group\":16,\"contentId\":\"842\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f58-zpg-r.zdn.vn/jpg/6547931066087275058/4e0b27ad447dfa23a36c.jpg', thumb='https://f58-zpg-r.zdn.vn/jpg/6547931066087275058/4e0b27ad447dfa23a36c.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":5,\"total_item_in_group\":16,\"contentId\":\"842\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338834928486",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123758654",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f49-zpg-r.zdn.vn/jpg/2195074654339988969/d22daeb9cd6973372a78.jpg",
+            "thumb": "https://f49-zpg-r.zdn.vn/jpg/2195074654339988969/d22daeb9cd6973372a78.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":7,\"total_item_in_group\":16,\"contentId\":\"844\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f49-zpg-r.zdn.vn/jpg/2195074654339988969/d22daeb9cd6973372a78.jpg', thumb='https://f49-zpg-r.zdn.vn/jpg/2195074654339988969/d22daeb9cd6973372a78.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":7,\"total_item_in_group\":16,\"contentId\":\"844\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338834939107",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123758959",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f60-zpg-r.zdn.vn/jpg/993011816114644945/40f2ec798fa931f768b8.jpg",
+            "thumb": "https://f60-zpg-r.zdn.vn/jpg/993011816114644945/40f2ec798fa931f768b8.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":8,\"total_item_in_group\":16,\"contentId\":\"845\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f60-zpg-r.zdn.vn/jpg/993011816114644945/40f2ec798fa931f768b8.jpg', thumb='https://f60-zpg-r.zdn.vn/jpg/993011816114644945/40f2ec798fa931f768b8.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":8,\"total_item_in_group\":16,\"contentId\":\"845\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338834950567",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123759137",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f49-zpg-r.zdn.vn/jpg/1337424048017901972/98f0d375b0a50efb57b4.jpg",
+            "thumb": "https://f49-zpg-r.zdn.vn/jpg/1337424048017901972/98f0d375b0a50efb57b4.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":9,\"total_item_in_group\":16,\"contentId\":\"847\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f49-zpg-r.zdn.vn/jpg/1337424048017901972/98f0d375b0a50efb57b4.jpg', thumb='https://f49-zpg-r.zdn.vn/jpg/1337424048017901972/98f0d375b0a50efb57b4.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":9,\"total_item_in_group\":16,\"contentId\":\"847\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338834969909",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123759506",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f65-zpg-r.zdn.vn/jpg/3156338171954754511/f4d981a5e3755d2b0464.jpg",
+            "thumb": "https://f65-zpg-r.zdn.vn/jpg/3156338171954754511/f4d981a5e3755d2b0464.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":10,\"total_item_in_group\":16,\"contentId\":\"848\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f65-zpg-r.zdn.vn/jpg/3156338171954754511/f4d981a5e3755d2b0464.jpg', thumb='https://f65-zpg-r.zdn.vn/jpg/3156338171954754511/f4d981a5e3755d2b0464.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":10,\"total_item_in_group\":16,\"contentId\":\"848\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338834983757",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123759805",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f63-zpg-r.zdn.vn/jpg/9002192114588061627/7a4cdd39bfe901b758f8.jpg",
+            "thumb": "https://f63-zpg-r.zdn.vn/jpg/9002192114588061627/7a4cdd39bfe901b758f8.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":11,\"total_item_in_group\":16,\"contentId\":\"849\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f63-zpg-r.zdn.vn/jpg/9002192114588061627/7a4cdd39bfe901b758f8.jpg', thumb='https://f63-zpg-r.zdn.vn/jpg/9002192114588061627/7a4cdd39bfe901b758f8.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":11,\"total_item_in_group\":16,\"contentId\":\"849\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338834997463",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123760064",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f51-zpg-r.zdn.vn/jpg/2609955692214183954/a33fdc4fbe9f00c1598e.jpg",
+            "thumb": "https://f51-zpg-r.zdn.vn/jpg/2609955692214183954/a33fdc4fbe9f00c1598e.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":12,\"total_item_in_group\":16,\"contentId\":\"850\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f51-zpg-r.zdn.vn/jpg/2609955692214183954/a33fdc4fbe9f00c1598e.jpg', thumb='https://f51-zpg-r.zdn.vn/jpg/2609955692214183954/a33fdc4fbe9f00c1598e.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":12,\"total_item_in_group\":16,\"contentId\":\"850\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338835016968",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123760309",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f60-zpg-r.zdn.vn/jpg/9044538758154316545/64d466bd046dba33e37c.jpg",
+            "thumb": "https://f60-zpg-r.zdn.vn/jpg/9044538758154316545/64d466bd046dba33e37c.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":13,\"total_item_in_group\":16,\"contentId\":\"851\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f60-zpg-r.zdn.vn/jpg/9044538758154316545/64d466bd046dba33e37c.jpg', thumb='https://f60-zpg-r.zdn.vn/jpg/9044538758154316545/64d466bd046dba33e37c.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":13,\"total_item_in_group\":16,\"contentId\":\"851\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338835031950",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123760643",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f51-zpg-r.zdn.vn/jpg/7697256285120801397/95d400b56265dc3b8574.jpg",
+            "thumb": "https://f51-zpg-r.zdn.vn/jpg/7697256285120801397/95d400b56265dc3b8574.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":14,\"total_item_in_group\":16,\"contentId\":\"852\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f51-zpg-r.zdn.vn/jpg/7697256285120801397/95d400b56265dc3b8574.jpg', thumb='https://f51-zpg-r.zdn.vn/jpg/7697256285120801397/95d400b56265dc3b8574.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":14,\"total_item_in_group\":16,\"contentId\":\"852\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338835043342",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123760836",
+        "msgType": "chat.photo",
+        "content": {
+            "href": "https://f60-zpg-r.zdn.vn/jpg/4511519621358673339/8ae80bb46964d73a8e75.jpg",
+            "thumb": "https://f60-zpg-r.zdn.vn/jpg/4511519621358673339/8ae80bb46964d73a8e75.jpg",
+            "params": "{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":15,\"total_item_in_group\":16,\"contentId\":\"853\",\"convertible\":\"jxl\"}"
+        },
+        "text": "Message(title='', description='', href='https://f60-zpg-r.zdn.vn/jpg/4511519621358673339/8ae80bb46964d73a8e75.jpg', thumb='https://f60-zpg-r.zdn.vn/jpg/4511519621358673339/8ae80bb46964d73a8e75.jpg', childnumber=0, action='', params='{\"width\":1600,\"height\":720,\"is_group_layout\":1,\"group_layout_id\":1740123756030,\"id_in_group\":15,\"total_item_in_group\":16,\"contentId\":\"853\",\"convertible\":\"jxl\"}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338835142110",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123762769",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Giá đẹp là bay",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338835525108",
+        "uidFrom": "0",
+        "cliMsgId": "1740123769584",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Gửi tuananh02022007,\n\nBạn đã yêu cầu xác minh email vxkiue@gmail.com vào 2025-02-21 14:42:07 +07. Để tiếp tục, vui lòng nhập mã xác minh: 04960972 trong phần Thông tin tài khoản hoặc click vào đường link dưới đây:\n\nhttps://account.garena.com/ui/account/email/verify?uid=573777712&verify_code=04960972 \n\nMã xác minh và đường link sẽ hết hạn 2 phút sau khi email được gửi.\nNếu bạn không gửi yêu cầu này, hãy ngay lập tức liên hệ với bộ phận chăm sóc khách hàng của chúng tôi.\n\nEmail này được được gửi tự động. Vui lòng không trả lời email này.\n\nTrân trọng,\nGarena Account Center\n\nCopyright © Garena Online Pte. Ltd. All rights reserved.",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338836445777",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123785870",
+        "msgType": "webchat",
+        "content": {},
+        "text": "Yama tushita đủ thông thạo",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338840763541",
+        "uidFrom": "8161574735930726169",
+        "cliMsgId": "1740123862235",
+        "msgType": "webchat",
+        "content": {},
+        "text": "@Ng Quoc Kiet t mua yeti",
+        "params": null,
+        "id": "",
+        "catId": ""
+    },
+    {
+        "msgId": "6338913587105",
+        "uidFrom": "0",
+        "cliMsgId": "1740125108231",
+        "msgType": "chat.video.msg",
+        "content": {
+            "href": "https://i.imgur.com/vYXYla6.mp4",
+            "thumb": "None",
+            "params": "{\"duration\":9533,\"video_height\":854,\"fileSize\":0,\"video_width\":640}"
+        },
+        "text": "Message(title='15:05 | Chiều đến rồi, làm gì đó thú vị nào! 🌇\\n\\nCung cấp vitamin gái cho anh em đây!!! 😍', description='', href='https://i.imgur.com/vYXYla6.mp4', thumb='None', childnumber=0, action='', params='{\"duration\":9533,\"video_height\":854,\"fileSize\":0,\"video_width\":640}', type='')",
+        "params": null,
+        "id": "",
+        "catId": ""
+    }
+]
